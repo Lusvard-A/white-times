@@ -9,19 +9,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Armenian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 <style>
 :root {
-  --bg: #0C0A09;
-  --bg-elevated: #14110F;
-  --surface: #1A1613;
-  --surface-card: #161310;
-  --ivory: #F6F1E7;
-  --cream: #E6DDD0;
-  --muted: #A69B8D;
-  --gold: #C8A464;
-  --gold-light: #E2C58B;
-  --gold-soft: rgba(200, 164, 100, 0.14);
-  --line: rgba(200, 164, 100, 0.22);
-  --line-subtle: rgba(246, 241, 231, 0.09);
-  --shadow-lux: 0 28px 60px -24px rgba(0, 0, 0, 0.85);
+  --bg: #FAF6F0;
+  --bg-elevated: #F3ECE2;
+  --surface: #FFFFFF;
+  --surface-card: #FFFFFF;
+  --ivory: #241D17;
+  --cream: #4A3E35;
+  --muted: #786A5E;
+  --gold: #B08843;
+  --gold-light: #8C6728;
+  --gold-soft: rgba(176, 136, 67, 0.12);
+  --line: rgba(176, 136, 67, 0.30);
+  --line-subtle: rgba(36, 29, 23, 0.09);
+  --shadow-lux: 0 22px 48px -20px rgba(48, 34, 18, 0.14);
   --r-lg: 18px;
   --r-md: 12px;
   --tr: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
@@ -89,7 +89,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(12, 10, 9, 0.88);
+  background-color: rgba(250, 246, 240, 0.92);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
@@ -119,7 +119,7 @@ header {
   height: 40px;
   border-radius: 999px;
   border: 1px solid var(--gold);
-  background: radial-gradient(circle at 30% 30%, rgba(200, 164, 100, 0.25), rgba(20, 17, 15, 0.9));
+  background: radial-gradient(circle at 30% 30%, rgba(214, 181, 117, 0.32), #FFFFFF);
   color: var(--gold-light);
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.3rem;
@@ -262,7 +262,7 @@ header {
   justify-content: center;
   min-height: 44px;
   border-radius: 999px;
-  background-color: rgba(20, 17, 15, 0.65);
+  background-color: rgba(255, 255, 255, 0.85);
   color: var(--ivory);
   border: 1px solid var(--line);
   font-size: 0.78rem;
@@ -340,7 +340,7 @@ header {
   min-height: 78vh;
   max-height: 860px;
   overflow: hidden;
-  background-color: #090807;
+  background-color: #EDE4D8;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -365,9 +365,7 @@ header {
 .hero-video-scrim {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at 50% 35%, rgba(12, 10, 9, 0.12) 0%, rgba(12, 10, 9, 0.62) 100%),
-    linear-gradient(180deg, rgba(12, 10, 9, 0.42) 0%, rgba(12, 10, 9, 0.25) 45%, rgba(12, 10, 9, 0.94) 100%);
+  background: linear-gradient(180deg, rgba(250, 246, 240, 0.12) 0%, rgba(24, 18, 13, 0.18) 55%, rgba(24, 18, 13, 0.62) 100%);
   pointer-events: none;
 }
 
@@ -392,7 +390,7 @@ header {
   gap: 0.55rem;
   border-radius: 999px;
   border: 1px solid var(--line);
-  background-color: rgba(12, 10, 9, 0.68);
+  background-color: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(8px);
   padding: 0.38rem 1rem;
   font-size: 0.68rem;
@@ -416,8 +414,8 @@ header {
   font-weight: 500;
   line-height: 1.06;
   letter-spacing: 0.01em;
-  color: var(--ivory);
-  text-shadow: 0 8px 34px rgba(0, 0, 0, 0.72);
+  color: #FFFFFF;
+  text-shadow: 0 4px 24px rgba(24, 18, 13, 0.65);
   max-width: 18ch;
   overflow-wrap: break-word;
 }
@@ -439,9 +437,9 @@ header {
   font-size: 0.95rem;
   font-weight: 300;
   line-height: 1.68;
-  color: var(--cream);
+  color: #FBF7F0;
   max-width: 38rem;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+  text-shadow: 0 2px 14px rgba(24, 18, 13, 0.65);
 }
 
 @media (min-width: 640px) {
@@ -555,7 +553,7 @@ header {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
-  background-color: #080706;
+  background-color: #EDE4D8;
   overflow: hidden;
 }
 
@@ -571,7 +569,7 @@ header {
   top: 0.85rem;
   left: 0.85rem;
   border-radius: 999px;
-  background-color: rgba(12, 10, 9, 0.78);
+  background-color: rgba(255, 255, 255, 0.90);
   border: 1px solid var(--line);
   padding: 0.28rem 0.8rem;
   font-size: 0.65rem;
@@ -648,7 +646,7 @@ header {
   border-radius: var(--r-md);
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  background-color: #090807;
+  background-color: #EDE4D8;
 }
 
 .lux-frame-inner video,
@@ -711,7 +709,7 @@ header {
   border-radius: var(--r-md);
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  background-color: #090807;
+  background-color: #EDE4D8;
 }
 
 .slideshow-stage img {
@@ -726,7 +724,7 @@ header {
   top: 0.85rem;
   left: 0.85rem;
   border-radius: 999px;
-  background-color: rgba(12, 10, 9, 0.82);
+  background-color: rgba(255, 255, 255, 0.90);
   border: 1px solid var(--line);
   padding: 0.28rem 0.85rem;
   font-size: 0.68rem;
@@ -953,7 +951,7 @@ header {
   aspect-ratio: 4 / 3;
   width: 100%;
   overflow: hidden;
-  background-color: #090807;
+  background-color: #EDE4D8;
 }
 
 .gallery-thumb img {
@@ -1160,7 +1158,7 @@ footer {
   align-items: center;
   justify-content: center;
   padding: 1rem;
-  background-color: rgba(5, 4, 4, 0.78);
+  background-color: rgba(36, 29, 23, 0.55);
   backdrop-filter: blur(8px);
   overflow-y: auto;
 }
@@ -1287,7 +1285,7 @@ footer {
     <section class="hero-video-banner" aria-label="White Times atmosphere video">
       <video
         id="heroVideo"
-        src="video_1.mp4"
+        src="Screen Recording - Dec 8, 2026, 104050 PM.mp4"
         autoplay
         loop
         muted
@@ -1335,7 +1333,7 @@ footer {
               <div class="video-frame-16x9">
                 <video
                   id="featureReelVideo"
-                  src="video_1.mp4"
+                  src="Screen Recording - Dec 8, 2026, 104050 PM.mp4"
                   autoplay
                   loop
                   muted
@@ -1389,7 +1387,7 @@ footer {
           <div class="lux-frame">
             <div class="lux-frame-inner">
               <video
-                src="128905-742901848_medium.mp4"
+                src="Screen Recording - Dec 8, 2026, 104050 PM.mp4"
                 autoplay
                 loop
                 muted
@@ -1690,7 +1688,7 @@ footer {
   <script>
     const SLIDESHOW_PHOTOS = [
       {
-        url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85',
+        url: 'Screenshot 2026-11-18 002115.png',
         titles: {
           en: 'Candlelit Reception Tables & Ivory Florals',
           hy: 'Մոմավառ Սեղաններ և Փղոսկրյա Ծաղիկներ',
@@ -1703,7 +1701,7 @@ footer {
         }
       },
       {
-        url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=85',
+        url: 'Screenshot 2026-11-18 002130.png',
         titles: {
           en: 'Banquet Dining Hall & Architectural Warmth',
           hy: 'Հանդիսությունների Սրահ և Ջերմ Ճարտարապետություն',
@@ -1716,7 +1714,7 @@ footer {
         }
       },
       {
-        url: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=85',
+        url: 'Screenshot 2026-11-18 002155.png',
         titles: {
           en: 'Evening Toast & Private Celebration Setting',
           hy: 'Երեկոյան Բաժակաճառ և Մասնավոր Տոն',
@@ -1733,39 +1731,27 @@ footer {
     const GALLERY_ITEMS = [
       {
         category: 'weddings',
-        url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85',
+        url: 'Screenshot 2026-11-18 002115.png',
         titles: { en: 'Ivory Rose & Taper Candle Table', hy: 'Փղոսկրյա Վարդեր և Մոմեր', ru: 'Стол с Розами Айвори и Свечами' },
         captions: { en: 'Full banquet table styling with crystal stemware and soft candlelight.', hy: 'Բանկետային սեղանի ձևավորում՝ բյուրեղապակյա բաժակներով և մոմերի լույսով։', ru: 'Сервировка банкетного стола с хрусталём и высокими свечами.' }
       },
       {
         category: 'weddings',
-        url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85',
+        url: 'Screenshot 2026-11-18 002130.png',
         titles: { en: 'Grand Wedding Reception Hall', hy: 'Հարսանեկան Ընդունելության Սրահ', ru: 'Главный Свадебный Зал' },
         captions: { en: 'Layered floral arrangements and classic seating for wedding receptions.', hy: 'Բազմաշերտ ծաղկային կոմպոզիցիաներ և դասական դասավորություն։', ru: 'Многослойная флористика и классическая рассадка гостей.' }
       },
       {
         category: 'private',
-        url: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85',
+        url: 'Screenshot 2026-11-18 002155.png',
         titles: { en: 'Intimate Candlelit Dinner', hy: 'Մոմավառ Ընտանեկան Ընթրիք', ru: 'Камерный Ужин при Свечах' },
         captions: { en: 'Warm evening ambiance tailored for anniversaries and family gatherings.', hy: 'Ջերմ երեկոյան մթնոլորտ՝ հոբելյանների և ընտանեկան հանդիպումների համար։', ru: 'Тёплая вечерняя атмосфера для юбилеев и семейных встреч.' }
       },
       {
-        category: 'private',
-        url: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1400&q=85',
-        titles: { en: 'Floral Centerpiece & Crystal Detail', hy: 'Ծաղկային Կենտրոն և Բյուրեղապակի', ru: 'Цветочный Центр и Хрусталь' },
-        captions: { en: 'White and blush florals paired with fine porcelain and glassware.', hy: 'Սպիտակ և նուրբ վարդագույն ծաղիկներ՝ նրբաճաշակ սպասքի հետ։', ru: 'Белые и пудровые цветы в сочетании с фарфором и хрусталём.' }
-      },
-      {
         category: 'galas',
-        url: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1400&q=85',
-        titles: { en: 'Evening Gala & Champagne Service', hy: 'Երեկոյան Գալա և Շամպայն', ru: 'Вечерний Гала-Приём' },
+        url: 'Screenshot 2026-11-18 002217.png',
+        titles: { en: 'Evening Gala & Champagne Setting', hy: 'Երեկոյան Գալա և Հանդիսավոր Սրահ', ru: 'Вечерний Гала-Приём' },
         captions: { en: 'Coordinated evening lighting and hospitality flow for gala receptions.', hy: 'Երեկոյան լուսավորություն և սահուն սպասարկում՝ գալա ընդունելությունների համար։', ru: 'Выверенный вечерний свет и сервис для торжественных приёмов.' }
-      },
-      {
-        category: 'galas',
-        url: 'https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=1400&q=85',
-        titles: { en: 'Sheer Drapery & Golden Glow', hy: 'Նուրբ Վարագույրներ և Ոսկե Լույս', ru: 'Лёгкий Текстиль и Золотой Свет' },
-        captions: { en: 'Soft architectural drapery framing the celebration hall at dusk.', hy: 'Նուրբ վարագույրներ և ջերմ լուսավորություն՝ երեկոյան սրահում։', ru: 'Воздушная драпировка и тёплое освещение вечернего зала.' }
       }
     ];
 
