@@ -3,29 +3,28 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title id="pageTitle">Maison Blanche &amp; Or — Maximalist French Events, Dining &amp; Editorial Shoots</title>
+<title id="pageTitle">White Times — Luxury Banquet Hall &amp; Private Celebrations · Yerevan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Armenian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Armenian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 <style>
 :root {
-  --parchment: #FBF6EE;
-  --parchment-deep: #F2E7D5;
-  --velvet-wine: #5A1629;
-  --velvet-wine-dark: #3E0D1B;
-  --espresso: #231612;
-  --umber: #654E43;
-  --antique-gold: #B88B2E;
-  --bright-gold: #D4A843;
-  --gold-tint: #FDF5E2;
-  --rose-blush: #E8C7BE;
-  --line: #E2D1B7;
-  --line-gold: #CFA95A;
-  --shadow-luxe: 0 22px 48px -18px rgba(35, 22, 18, 0.24);
-  --shadow-gold: 0 16px 36px -14px rgba(184, 139, 46, 0.34);
-  --r-lg: 22px;
-  --r-md: 15px;
-  --tr: all 0.24s ease;
+  --bg: #0C0A09;
+  --bg-elevated: #14110F;
+  --surface: #1A1613;
+  --surface-card: #161310;
+  --ivory: #F6F1E7;
+  --cream: #E6DDD0;
+  --muted: #A69B8D;
+  --gold: #C8A464;
+  --gold-light: #E2C58B;
+  --gold-soft: rgba(200, 164, 100, 0.14);
+  --line: rgba(200, 164, 100, 0.22);
+  --line-subtle: rgba(246, 241, 231, 0.09);
+  --shadow-lux: 0 28px 60px -24px rgba(0, 0, 0, 0.85);
+  --r-lg: 18px;
+  --r-md: 12px;
+  --tr: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 *, *::before, *::after {
@@ -34,7 +33,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 78px;
+  scroll-padding-top: 76px;
 }
 
 body {
@@ -42,19 +41,11 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: var(--parchment);
-  background-image:
-    radial-gradient(circle at 12% 6%, rgba(184, 139, 46, 0.14), transparent 36%),
-    radial-gradient(circle at 88% 12%, rgba(90, 22, 41, 0.09), transparent 40%),
-    radial-gradient(circle at 50% 95%, rgba(212, 168, 67, 0.10), transparent 45%);
-  color: var(--espresso);
+  background-color: var(--bg);
+  color: var(--ivory);
   font-family: "Plus Jakarta Sans", "Noto Sans Armenian", system-ui, -apple-system, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
-}
-
-body.modal-open {
-  overflow: hidden;
 }
 
 .font-display {
@@ -63,17 +54,17 @@ body.modal-open {
 
 .container {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
-  padding-left: 1.1rem;
-  padding-right: 1.1rem;
+  padding-left: 1.15rem;
+  padding-right: 1.15rem;
 }
 
 @media (min-width: 640px) {
   .container {
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
   }
 }
 
@@ -93,43 +84,21 @@ body.modal-open {
   display: none !important;
 }
 
-/* Ornate French Maximalist Divider */
-.ornament-rule {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  margin: 0.65rem 0 0;
-  color: var(--antique-gold);
-  font-size: 0.85rem;
-}
-
-.ornament-rule::before,
-.ornament-rule::after {
-  content: "";
-  height: 1px;
-  flex: 1;
-  max-width: 90px;
-  background: linear-gradient(90deg, var(--line-gold), transparent);
-}
-
-.ornament-rule::after {
-  background: linear-gradient(270deg, var(--line-gold), transparent);
-}
-
-/* Header & Navigation */
+/* Header */
 header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(251, 246, 238, 0.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line-gold);
+  background-color: rgba(12, 10, 9, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
 }
 
 .header-inner {
-  min-height: 70px;
-  padding-top: 0.45rem;
-  padding-bottom: 0.45rem;
+  min-height: 72px;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -139,7 +108,7 @@ header {
 .brand-link {
   display: flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.75rem;
   text-decoration: none;
   min-width: 0;
   max-width: 280px;
@@ -149,27 +118,27 @@ header {
   width: 40px;
   height: 40px;
   border-radius: 999px;
-  background: linear-gradient(135deg, var(--velvet-wine) 0%, #83223D 55%, var(--antique-gold) 100%);
-  color: var(--gold-tint);
-  border: 1px solid var(--bright-gold);
+  border: 1px solid var(--gold);
+  background: radial-gradient(circle at 30% 30%, rgba(200, 164, 100, 0.25), rgba(20, 17, 15, 0.9));
+  color: var(--gold-light);
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.3rem;
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: var(--shadow-gold);
 }
 
 .brand-title {
   display: block;
   font-family: "Cormorant Garamond", "Noto Sans Armenian", Georgia, serif;
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--espresso);
-  line-height: 1.1;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ivory);
+  line-height: 1.08;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -177,12 +146,12 @@ header {
 
 .brand-sub {
   display: block;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--antique-gold);
-  line-height: 1.25;
+  color: var(--gold);
+  line-height: 1.3;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -191,27 +160,26 @@ header {
 .desktop-nav {
   display: none;
   align-items: center;
-  gap: 1.25rem;
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: var(--umber);
+  gap: 1.4rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 .desktop-nav a {
   color: inherit;
   text-decoration: none;
   white-space: nowrap;
-  padding: 0.25rem 0;
-  border-bottom: 1.5px solid transparent;
   transition: var(--tr);
 }
 
 .desktop-nav a:hover {
-  color: var(--velvet-wine);
-  border-bottom-color: var(--antique-gold);
+  color: var(--gold-light);
 }
 
-@media (min-width: 920px) {
+@media (min-width: 940px) {
   .desktop-nav {
     display: flex;
   }
@@ -220,7 +188,7 @@ header {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.55rem;
   flex-shrink: 0;
 }
 
@@ -230,19 +198,20 @@ header {
 
 .lang-select {
   appearance: none;
-  min-height: 38px;
+  min-height: 40px;
   border-radius: 999px;
-  background-color: #FFFFFF;
-  color: var(--espresso);
-  border: 1px solid var(--line-gold);
+  background-color: var(--surface);
+  color: var(--ivory);
+  border: 1px solid var(--line);
   padding: 0.35rem 1.85rem 0.35rem 0.8rem;
   font-size: 0.75rem;
-  font-weight: 700;
+  font-weight: 500;
   cursor: pointer;
+  transition: var(--tr);
 }
 
 .lang-select:hover {
-  background-color: var(--gold-tint);
+  border-color: var(--gold);
 }
 
 .lang-arrow {
@@ -252,80 +221,81 @@ header {
   top: 50%;
   transform: translateY(-50%);
   font-size: 0.625rem;
-  color: var(--antique-gold);
-  font-weight: 700;
+  color: var(--gold);
 }
 
-.btn-primary {
+.btn-gold {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 42px;
+  min-height: 44px;
   border-radius: 999px;
-  background: linear-gradient(135deg, var(--velvet-wine) 0%, #7B1E38 100%);
-  color: #FFFFFF;
-  border: 1px solid var(--bright-gold);
-  font-size: 0.8125rem;
+  background: linear-gradient(135deg, #D6B575 0%, #B48B47 100%);
+  color: #120E0B;
+  border: 1px solid rgba(255, 240, 205, 0.35);
+  font-size: 0.78rem;
   font-weight: 600;
-  line-height: 1.25;
-  padding: 0.55rem 1.3rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  padding: 0.6rem 1.4rem;
   text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 8px 20px -10px rgba(90, 22, 41, 0.55);
   transition: var(--tr);
 }
 
-.btn-primary:hover {
-  background: linear-gradient(135deg, var(--velvet-wine-dark) 0%, var(--velvet-wine) 100%);
+.btn-gold:hover {
+  filter: brightness(1.07);
   transform: translateY(-1px);
-  box-shadow: var(--shadow-gold);
 }
 
 .btn-pill {
-  min-height: 38px;
-  font-size: 0.75rem;
-  padding: 0.375rem 1.05rem;
+  min-height: 40px;
+  font-size: 0.7rem;
+  padding: 0.4rem 1.05rem;
   white-space: nowrap;
 }
 
-.btn-secondary {
+.btn-outline-gold {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 42px;
+  min-height: 44px;
   border-radius: 999px;
-  background-color: #FFFFFF;
-  color: var(--espresso);
-  border: 1px solid var(--line-gold);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  line-height: 1.25;
-  padding: 0.55rem 1.2rem;
+  background-color: rgba(20, 17, 15, 0.65);
+  color: var(--ivory);
+  border: 1px solid var(--line);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  padding: 0.6rem 1.35rem;
   text-decoration: none;
   cursor: pointer;
   transition: var(--tr);
 }
 
-.btn-secondary:hover {
-  background-color: var(--gold-tint);
-  border-color: var(--antique-gold);
-  color: var(--velvet-wine);
+.btn-outline-gold:hover {
+  border-color: var(--gold);
+  color: var(--gold-light);
+  background-color: var(--surface);
 }
 
 .mobile-menu-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   border-radius: 999px;
-  background-color: #FFFFFF;
-  border: 1px solid var(--line-gold);
-  color: var(--espresso);
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--gold-light);
   cursor: pointer;
 }
 
-@media (min-width: 920px) {
+@media (min-width: 940px) {
   .mobile-menu-btn,
   #mobileDrawer {
     display: none !important;
@@ -340,298 +310,324 @@ header {
 }
 
 #mobileDrawer {
-  background-color: var(--parchment);
-  border-top: 1px solid var(--line-gold);
-  padding: 1rem;
+  background-color: var(--bg-elevated);
+  border-top: 1px solid var(--line);
+  padding: 1.1rem 0 1.35rem;
 }
 
 .mobile-nav-list {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.9rem;
 }
 
 .mobile-nav-list a {
-  padding: 0.45rem 0.25rem;
+  padding: 0.55rem 0.25rem;
   font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--espresso);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cream);
   text-decoration: none;
+  border-bottom: 1px solid var(--line-subtle);
 }
 
-.mobile-nav-list a:hover {
-  color: var(--velvet-wine);
-}
-
-/* Sections */
-.section-cream {
-  background-color: #FFFDF9;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 3.4rem 0;
-}
-
-.section-salon {
-  background-color: var(--parchment);
-  padding: 3.4rem 0;
-}
-
-@media (min-width: 640px) {
-  .section-cream,
-  .section-salon {
-    padding: 4.35rem 0;
-  }
-}
-
-/* 1. Full-Bleed Video Banner with Overlaid Headline Only */
-.video-banner {
+/* 1. FULL-BLEED CINEMATIC HERO VIDEO (video_1.mp4) */
+.hero-video-banner {
   position: relative;
   width: 100%;
-  min-height: 390px;
-  height: 58vh;
-  max-height: 580px;
+  min-height: 78vh;
+  max-height: 860px;
   overflow: hidden;
-  background-color: var(--espresso);
-  border-bottom: 2px solid var(--antique-gold);
+  background-color: #090807;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
 }
 
-.video-banner video,
-.video-banner canvas {
+@media (min-width: 768px) {
+  .hero-video-banner {
+    min-height: 84vh;
+  }
+}
+
+.hero-video-banner video {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
 }
 
-.video-banner-scrim {
+.hero-video-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(35, 22, 18, 0.48) 0%,
-    rgba(62, 13, 27, 0.56) 55%,
-    rgba(25, 14, 11, 0.74) 100%
-  );
+  background:
+    radial-gradient(circle at 50% 35%, rgba(12, 10, 9, 0.12) 0%, rgba(12, 10, 9, 0.62) 100%),
+    linear-gradient(180deg, rgba(12, 10, 9, 0.42) 0%, rgba(12, 10, 9, 0.25) 45%, rgba(12, 10, 9, 0.94) 100%);
   pointer-events: none;
 }
 
-.video-banner-overlay {
+.hero-video-content {
   position: relative;
   z-index: 2;
   width: 100%;
   max-width: 980px;
-  padding: 2rem 1.35rem;
+  padding: 3.5rem 1.25rem 3.25rem;
   text-align: center;
 }
 
-.video-banner-title {
-  margin: 0;
-  font-size: 2.4rem;
-  font-weight: 600;
-  font-style: italic;
-  line-height: 1.08;
-  letter-spacing: -0.015em;
-  color: #FFF9EE;
-  text-shadow: 0 6px 28px rgba(15, 8, 8, 0.65);
-  overflow-wrap: break-word;
-}
-
 @media (min-width: 640px) {
-  .video-banner-title {
-    font-size: 3.3rem;
+  .hero-video-content {
+    padding: 4.5rem 1.75rem 4rem;
   }
 }
 
-@media (min-width: 1024px) {
-  .video-banner-title {
-    font-size: 3.9rem;
-  }
-}
-
-/* 2. Intro Hero Below Video */
-.hero-section {
-  padding: 2.75rem 0 3.4rem;
-}
-
-@media (min-width: 640px) {
-  .hero-section {
-    padding: 3.4rem 0 4rem;
-  }
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2.1rem;
-  align-items: center;
-}
-
-@media (min-width: 1024px) {
-  .hero-grid {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 2.4rem;
-  }
-  .hero-copy {
-    grid-column: span 6 / span 6;
-    min-width: 0;
-  }
-  .hero-visual {
-    grid-column: span 6 / span 6;
-    min-width: 0;
-  }
-}
-
-.eyebrow-pill {
+.lux-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  max-width: 100%;
+  gap: 0.55rem;
   border-radius: 999px;
-  background-color: var(--gold-tint);
-  border: 1px solid var(--line-gold);
-  padding: 0.34rem 0.9rem;
+  border: 1px solid var(--line);
+  background-color: rgba(12, 10, 9, 0.68);
+  backdrop-filter: blur(8px);
+  padding: 0.38rem 1rem;
   font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-weight: 500;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--velvet-wine);
-  line-height: 1.3;
+  color: var(--gold-light);
 }
 
-.eyebrow-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 999px;
-  background-color: var(--antique-gold);
+.lux-eyebrow-diamond {
+  width: 5px;
+  height: 5px;
+  background-color: var(--gold);
+  transform: rotate(45deg);
   flex-shrink: 0;
 }
 
-.hero-h2 {
-  margin: 0.95rem 0 0;
-  font-size: 2.2rem;
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.015em;
-  color: var(--espresso);
+.hero-main-title {
+  margin: 1.05rem auto 0;
+  font-size: 2.35rem;
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: 0.01em;
+  color: var(--ivory);
+  text-shadow: 0 8px 34px rgba(0, 0, 0, 0.72);
+  max-width: 18ch;
   overflow-wrap: break-word;
 }
 
 @media (min-width: 640px) {
-  .hero-h2 {
-    font-size: 2.8rem;
+  .hero-main-title {
+    font-size: 3.55rem;
   }
 }
 
 @media (min-width: 1024px) {
-  .hero-h2 {
-    font-size: 3.1rem;
+  .hero-main-title {
+    font-size: 4.35rem;
   }
 }
 
-.hero-sub {
-  margin: 1rem 0 0;
+.hero-main-sub {
+  margin: 1.05rem auto 0;
   font-size: 0.95rem;
+  font-weight: 300;
   line-height: 1.68;
-  color: var(--umber);
-  max-width: 44rem;
+  color: var(--cream);
+  max-width: 38rem;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+}
+
+@media (min-width: 640px) {
+  .hero-main-sub {
+    font-size: 1.05rem;
+  }
 }
 
 .hero-cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.4rem;
-}
-
-.hero-stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-content: center;
   gap: 0.85rem;
   margin-top: 1.65rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line-gold);
-  max-width: 36rem;
 }
 
-.stat-box {
-  min-width: 0;
-  padding: 0.65rem 0.7rem;
-  border-radius: var(--r-md);
-  background: linear-gradient(180deg, #FFFFFF 0%, var(--gold-tint) 100%);
-  border: 1px solid var(--line-gold);
-  text-align: center;
+/* Sections */
+.section-dark {
+  background-color: var(--bg);
+  padding: 3.75rem 0;
 }
 
-.stat-num {
+.section-elevated {
+  background-color: var(--bg-elevated);
+  border-top: 1px solid var(--line-subtle);
+  border-bottom: 1px solid var(--line-subtle);
+  padding: 3.75rem 0;
+}
+
+@media (min-width: 640px) {
+  .section-dark,
+  .section-elevated {
+    padding: 4.75rem 0;
+  }
+}
+
+.section-tag {
   display: block;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.55rem;
-  font-weight: 700;
-  line-height: 1.1;
-  color: var(--velvet-wine);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  line-height: 1.35;
+}
+
+.section-h2 {
+  margin: 0.45rem 0 0;
+  font-size: 2.05rem;
+  font-weight: 500;
+  line-height: 1.08;
+  color: var(--ivory);
   overflow-wrap: break-word;
 }
 
 @media (min-width: 640px) {
-  .stat-num {
-    font-size: 1.75rem;
+  .section-h2 {
+    font-size: 2.75rem;
   }
 }
 
-.stat-lbl {
-  display: block;
-  margin-top: 0.25rem;
-  font-size: 0.72rem;
-  font-weight: 500;
-  line-height: 1.35;
-  color: var(--umber);
-  overflow-wrap: break-word;
+.section-lead {
+  margin: 0.65rem 0 0;
+  font-size: 0.94rem;
+  font-weight: 300;
+  line-height: 1.68;
+  color: var(--muted);
+  max-width: 44rem;
 }
 
-.hero-frame {
+.gold-rule {
+  width: 54px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin: 1rem 0;
+}
+
+/* 2. CINEMA REELS SHOWCASE (VIDEO + CURATED MOMENTS) */
+.cinema-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2.1rem;
+  align-items: stretch;
+}
+
+@media (min-width: 960px) {
+  .cinema-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+  .cinema-main {
+    grid-column: span 7 / span 7;
+  }
+  .cinema-side {
+    grid-column: span 5 / span 5;
+  }
+}
+
+.video-card {
   border-radius: var(--r-lg);
-  background: linear-gradient(160deg, #FFFFFF 0%, var(--parchment-deep) 100%);
-  border: 1.5px solid var(--line-gold);
-  padding: 0.95rem;
-  box-shadow: var(--shadow-luxe);
-}
-
-.hero-showcase-media {
-  position: relative;
-  border-radius: var(--r-md);
+  background-color: var(--surface-card);
+  border: 1px solid var(--line);
   overflow: hidden;
-  aspect-ratio: 4 / 3;
-  background-color: var(--parchment-deep);
-  border: 1px solid var(--line-gold);
+  box-shadow: var(--shadow-lux);
+  display: flex;
+  flex-direction: column;
 }
 
-.hero-showcase-media img {
+.video-frame-16x9 {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #080706;
+  overflow: hidden;
+}
+
+.video-frame-16x9 video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-/* 3. Photo + Text Editorial Spotlight */
+.video-badge-live {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  border-radius: 999px;
+  background-color: rgba(12, 10, 9, 0.78);
+  border: 1px solid var(--line);
+  padding: 0.28rem 0.8rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.video-card-body {
+  padding: 1.25rem 1.4rem 1.4rem;
+}
+
+.chapter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.chapter-btn {
+  width: 100%;
+  text-align: left;
+  border-radius: var(--r-md);
+  background-color: var(--surface);
+  border: 1px solid var(--line-subtle);
+  padding: 0.85rem 1rem;
+  color: var(--ivory);
+  cursor: pointer;
+  transition: var(--tr);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.chapter-btn:hover,
+.chapter-btn.active {
+  border-color: var(--gold);
+  background-color: rgba(200, 164, 100, 0.08);
+}
+
+/* 3. VENUE STORY & STATS */
 .spotlight-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.85rem;
+  gap: 2rem;
   align-items: center;
 }
 
 @media (min-width: 1024px) {
   .spotlight-grid {
     grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 2.5rem;
+    gap: 2.75rem;
   }
-  .spotlight-photo-col {
+  .spotlight-media-col {
     grid-column: span 6 / span 6;
   }
   .spotlight-text-col {
@@ -639,69 +635,74 @@ header {
   }
 }
 
-.spotlight-photo-card {
+.lux-frame {
   border-radius: var(--r-lg);
-  overflow: hidden;
-  border: 1.5px solid var(--line-gold);
-  background-color: #FFFFFF;
   padding: 0.65rem;
-  box-shadow: var(--shadow-luxe);
+  background: linear-gradient(145deg, rgba(200, 164, 100, 0.28), rgba(20, 17, 15, 0.9));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lux);
 }
 
-.spotlight-photo-card img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
+.lux-frame-inner {
+  position: relative;
   border-radius: var(--r-md);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background-color: #090807;
+}
+
+.lux-frame-inner video,
+.lux-frame-inner img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.section-tag {
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+}
+
+.stat-box {
+  min-width: 0;
+}
+
+.stat-num {
   display: block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--antique-gold);
-  line-height: 1.35;
-}
-
-.section-h2 {
-  margin: 0.35rem 0 0;
-  font-size: 2rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.85rem;
   font-weight: 600;
-  line-height: 1.12;
-  color: var(--espresso);
-  overflow-wrap: break-word;
+  line-height: 1.05;
+  color: var(--gold-light);
 }
 
-@media (min-width: 640px) {
-  .section-h2 {
-    font-size: 2.5rem;
-  }
+.stat-lbl {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
-.section-lead {
-  margin: 0.55rem 0 0;
-  font-size: 0.94rem;
-  line-height: 1.66;
-  color: var(--umber);
-  max-width: 48rem;
-}
-
-/* 4. Three-Photo Event Slideshow */
+/* 4. THREE-VIEW HIGH-RES SLIDESHOW */
 .slideshow-shell {
-  margin-top: 1.85rem;
+  margin-top: 2rem;
   border-radius: var(--r-lg);
-  background: linear-gradient(180deg, #FFFFFF 0%, var(--parchment-deep) 100%);
-  border: 1.5px solid var(--line-gold);
-  padding: 0.95rem;
-  box-shadow: var(--shadow-luxe);
+  background-color: var(--surface-card);
+  border: 1px solid var(--line);
+  padding: 0.85rem;
+  box-shadow: var(--shadow-lux);
 }
 
 @media (min-width: 640px) {
   .slideshow-shell {
-    padding: 1.3rem;
+    padding: 1.25rem;
   }
 }
 
@@ -710,8 +711,7 @@ header {
   border-radius: var(--r-md);
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  background-color: var(--parchment-deep);
-  border: 1px solid var(--line-gold);
+  background-color: #090807;
 }
 
 .slideshow-stage img {
@@ -723,19 +723,20 @@ header {
 
 .slide-counter {
   position: absolute;
-  top: 0.8rem;
-  left: 0.8rem;
+  top: 0.85rem;
+  left: 0.85rem;
   border-radius: 999px;
-  background-color: rgba(255, 253, 249, 0.95);
-  border: 1px solid var(--line-gold);
-  padding: 0.28rem 0.8rem;
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: var(--velvet-wine);
+  background-color: rgba(12, 10, 9, 0.82);
+  border: 1px solid var(--line);
+  padding: 0.28rem 0.85rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--gold-light);
 }
 
 .slideshow-footer {
-  margin-top: 1rem;
+  margin-top: 1.05rem;
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -757,56 +758,52 @@ header {
 }
 
 .slide-dot-btn {
-  min-height: 36px;
+  min-height: 38px;
   border-radius: 999px;
-  padding: 0.25rem 0.9rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  border: 1px solid var(--line-gold);
+  padding: 0.3rem 0.95rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
   cursor: pointer;
   transition: var(--tr);
 }
 
 .slide-dot-btn.active {
-  background-color: var(--velvet-wine);
-  color: #FFFFFF;
-  border-color: var(--velvet-wine);
+  background: linear-gradient(135deg, #D6B575 0%, #B48B47 100%);
+  color: #120E0B;
+  border-color: transparent;
+  font-weight: 600;
 }
 
 .slide-dot-btn:not(.active) {
-  background-color: #FFFFFF;
-  color: var(--espresso);
+  background-color: var(--surface);
+  color: var(--cream);
 }
 
 .slide-dot-btn:not(.active):hover {
-  background-color: var(--gold-tint);
-}
-
-.slide-arrows {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-shrink: 0;
+  border-color: var(--gold);
 }
 
 /* Cards & Grids */
-.luxury-card {
-  background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF8 100%);
-  border: 1px solid var(--line);
+.lux-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--line-subtle);
   border-radius: var(--r-lg);
   transition: var(--tr);
 }
 
-.luxury-card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-gold);
-  border-color: var(--antique-gold);
+.lux-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lux);
 }
 
 .celeb-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.05rem;
+  gap: 1rem;
   margin-top: 2rem;
 }
 
@@ -823,13 +820,14 @@ header {
 }
 
 .celeb-card {
-  padding: 1.25rem;
+  padding: 1.3rem;
   text-align: left;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 0.8rem;
+  gap: 0.85rem;
+  color: var(--ivory);
   min-width: 0;
 }
 
@@ -840,25 +838,24 @@ header {
   margin-top: 2rem;
 }
 
-@media (min-width: 820px) {
+@media (min-width: 840px) {
   .packages-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 .pkg-card {
-  padding: 1.6rem;
+  padding: 1.65rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 1.3rem;
+  gap: 1.35rem;
   min-width: 0;
 }
 
 .pkg-card.featured {
-  border: 1.5px solid var(--antique-gold);
-  background: linear-gradient(180deg, #FFFFFF 0%, var(--gold-tint) 100%);
-  box-shadow: var(--shadow-gold);
+  border: 1px solid var(--gold);
+  background: linear-gradient(180deg, rgba(200, 164, 100, 0.08) 0%, var(--surface-card) 45%);
 }
 
 .pkg-feature-list {
@@ -868,16 +865,16 @@ header {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  font-size: 0.8125rem;
+  font-size: 0.82rem;
   line-height: 1.48;
-  color: var(--umber);
+  color: var(--cream);
 }
 
 .gallery-header {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  margin-bottom: 1.85rem;
+  margin-bottom: 1.9rem;
 }
 
 @media (min-width: 768px) {
@@ -895,29 +892,32 @@ header {
 }
 
 .filter-pill {
-  min-height: 36px;
+  min-height: 38px;
   border-radius: 999px;
-  padding: 0.3rem 0.9rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  border: 1px solid var(--line-gold);
+  padding: 0.3rem 0.95rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
   cursor: pointer;
   transition: var(--tr);
 }
 
 .filter-pill.active {
-  background-color: var(--velvet-wine);
-  color: #FFFFFF;
-  border-color: var(--velvet-wine);
+  background: linear-gradient(135deg, #D6B575 0%, #B48B47 100%);
+  color: #120E0B;
+  border-color: transparent;
+  font-weight: 600;
 }
 
 .filter-pill:not(.active) {
-  background-color: #FFFFFF;
-  color: var(--espresso);
+  background-color: var(--surface);
+  color: var(--cream);
 }
 
 .filter-pill:not(.active):hover {
-  background-color: var(--gold-tint);
+  border-color: var(--gold);
 }
 
 .gallery-grid {
@@ -940,11 +940,12 @@ header {
 
 .gallery-tile {
   overflow: hidden;
-  padding: 0.55rem;
+  padding: 0;
   text-align: left;
   cursor: pointer;
   display: flex;
   flex-direction: column;
+  color: var(--ivory);
   min-width: 0;
 }
 
@@ -952,9 +953,7 @@ header {
   aspect-ratio: 4 / 3;
   width: 100%;
   overflow: hidden;
-  border-radius: var(--r-md);
-  background-color: var(--parchment-deep);
-  border: 1px solid var(--line);
+  background-color: #090807;
 }
 
 .gallery-thumb img {
@@ -962,24 +961,28 @@ header {
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.5s ease;
+}
+
+.gallery-tile:hover .gallery-thumb img {
+  transform: scale(1.03);
 }
 
 /* Estimator */
 .estimator-card {
   border-radius: var(--r-lg);
-  background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF8 100%);
-  border: 1.5px solid var(--line-gold);
-  padding: 1.55rem;
+  background-color: var(--surface-card);
+  border: 1px solid var(--line);
+  padding: 1.5rem;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2rem;
+  gap: 1.9rem;
   align-items: start;
-  box-shadow: var(--shadow-luxe);
 }
 
 @media (min-width: 640px) {
   .estimator-card {
-    padding: 2.1rem;
+    padding: 2.15rem;
   }
 }
 
@@ -998,20 +1001,20 @@ header {
 }
 
 .disclaimer-box {
-  margin-top: 0.8rem;
+  margin-top: 0.95rem;
   border-radius: var(--r-md);
-  background-color: var(--gold-tint);
-  border: 1px solid var(--line-gold);
+  background-color: var(--surface);
+  border: 1px solid var(--line-subtle);
   padding: 0.9rem 1.05rem;
   font-size: 0.78rem;
   line-height: 1.58;
-  color: var(--umber);
+  color: var(--muted);
 }
 
 .form-grid-2 {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.85rem;
+  gap: 0.9rem;
 }
 
 @media (min-width: 640px) {
@@ -1022,10 +1025,12 @@ header {
 
 .field-label {
   display: block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--espresso);
-  margin-bottom: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 0.4rem;
   line-height: 1.35;
 }
 
@@ -1033,26 +1038,18 @@ header {
 .field-select,
 .field-textarea {
   width: 100%;
-  border-radius: 0.8rem;
-  background-color: var(--parchment);
-  border: 1px solid var(--line-gold);
-  padding: 0.55rem 0.85rem;
+  border-radius: 0.75rem;
+  background-color: var(--bg);
+  border: 1px solid var(--line);
+  padding: 0.6rem 0.9rem;
   font-size: 0.875rem;
   font-family: inherit;
-  color: var(--espresso);
+  color: var(--ivory);
 }
 
 .field-input,
 .field-select {
-  min-height: 42px;
-}
-
-.field-input:focus,
-.field-select:focus,
-.field-textarea:focus {
-  outline: none;
-  border-color: var(--velvet-wine);
-  background-color: #FFFFFF;
+  min-height: 44px;
 }
 
 .addons-grid {
@@ -1071,45 +1068,46 @@ header {
 .addon-chip {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  border-radius: 0.8rem;
-  background-color: var(--parchment);
-  border: 1px solid var(--line);
-  padding: 0.55rem 0.75rem;
+  gap: 0.55rem;
+  border-radius: 0.75rem;
+  background-color: var(--bg);
+  border: 1px solid var(--line-subtle);
+  padding: 0.58rem 0.8rem;
   cursor: pointer;
-  line-height: 1.35;
+  line-height: 1.38;
+  color: var(--cream);
   overflow-wrap: break-word;
 }
 
 .addon-chip input {
-  accent-color: var(--velvet-wine);
+  accent-color: var(--gold);
   cursor: pointer;
   flex-shrink: 0;
 }
 
 .est-summary-box {
   border-radius: var(--r-lg);
-  background: linear-gradient(160deg, var(--gold-tint) 0%, #FFFFFF 100%);
-  border: 1.5px solid var(--line-gold);
-  padding: 1.45rem;
+  background: linear-gradient(160deg, rgba(200, 164, 100, 0.12) 0%, var(--bg) 70%);
+  border: 1px solid var(--line);
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 0.95rem;
 }
 
 /* Footer */
 footer {
-  background: linear-gradient(180deg, var(--parchment) 0%, var(--parchment-deep) 100%);
-  border-top: 1.5px solid var(--line-gold);
-  color: var(--espresso);
+  background-color: var(--bg-elevated);
+  border-top: 1px solid var(--line);
+  color: var(--ivory);
 }
 
 .footer-grid {
-  padding: 2.65rem 0;
+  padding: 2.85rem 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.65rem;
-  font-size: 0.78rem;
+  gap: 1.75rem;
+  font-size: 0.8rem;
 }
 
 @media (min-width: 768px) {
@@ -1119,38 +1117,38 @@ footer {
 }
 
 .footer-bottom {
-  border-top: 1px solid var(--line-gold);
+  border-top: 1px solid var(--line-subtle);
   padding: 1rem;
   text-align: center;
   font-size: 0.72rem;
-  color: var(--umber);
+  color: var(--muted);
 }
 
 .footer-socials {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
-  margin-top: 0.9rem;
+  gap: 0.6rem;
+  margin-top: 0.95rem;
 }
 
 .social-icon-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   border-radius: 999px;
-  background-color: #FFFFFF;
-  border: 1px solid var(--line-gold);
-  color: var(--velvet-wine);
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--gold-light);
   text-decoration: none;
   transition: var(--tr);
 }
 
 .social-icon-link:hover {
-  background-color: var(--velvet-wine);
-  border-color: var(--velvet-wine);
-  color: var(--gold-tint);
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: #120E0B;
 }
 
 /* Modals */
@@ -1162,8 +1160,8 @@ footer {
   align-items: center;
   justify-content: center;
   padding: 1rem;
-  background-color: rgba(25, 14, 11, 0.65);
-  backdrop-filter: blur(5px);
+  background-color: rgba(5, 4, 4, 0.78);
+  backdrop-filter: blur(8px);
   overflow-y: auto;
 }
 
@@ -1172,27 +1170,27 @@ footer {
   max-height: 90vh;
   overflow-y: auto;
   border-radius: var(--r-lg);
-  background-color: #FFFDF9;
-  border: 1.5px solid var(--line-gold);
-  box-shadow: var(--shadow-luxe);
-  padding: 1.4rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
+  padding: 1.45rem;
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  box-shadow: var(--shadow-lux);
 }
 
 @media (min-width: 640px) {
   .modal-card {
-    padding: 1.75rem;
+    padding: 1.85rem;
   }
 }
 
 .modal-card.sm {
-  max-width: 32rem;
+  max-width: 33rem;
 }
 
 .modal-card.lg {
-  max-width: 44rem;
+  max-width: 46rem;
 }
 
 .modal-head {
@@ -1200,46 +1198,44 @@ footer {
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.75rem;
-  border-bottom: 1px solid var(--line-gold);
-  padding-bottom: 0.85rem;
 }
 
 .close-btn {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   border-radius: 999px;
-  background-color: var(--gold-tint);
-  border: 1px solid var(--line-gold);
-  color: var(--espresso);
-  font-weight: 700;
-  font-size: 0.75rem;
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--gold-light);
+  font-weight: 600;
+  font-size: 0.8rem;
   cursor: pointer;
   flex-shrink: 0;
 }
 
 .close-btn:hover {
-  background-color: var(--velvet-wine);
-  color: #FFFFFF;
+  border-color: var(--gold);
 }
 </style>
 </head>
 <body>
 
-  <!-- Top Navigation Header -->
+  <!-- Header -->
   <header>
     <div class="container header-inner">
       <a href="#top" class="brand-link">
         <span class="brand-mark">W</span>
         <div style="min-width:0;">
-          <span class="brand-title">Maison White &amp; Or</span>
-          <span id="brandSub" class="brand-sub">French Salon · Events · Table · Shoots</span>
+          <span class="brand-title">White Times</span>
+          <span id="brandSub" class="brand-sub">Banquet Hall &amp; Events · Yerevan</span>
         </div>
       </a>
 
       <nav aria-label="Primary navigation" class="desktop-nav">
-        <a id="navStory" href="#story-block">Salon</a>
-        <a id="navCelebrations" href="#celebrations">Universes</a>
-        <a id="navPackages" href="#packages">Packages</a>
+        <a id="navFilm" href="#cinema-reel">Atmosphere</a>
+        <a id="navStory" href="#story-block">Venue</a>
+        <a id="navCelebrations" href="#celebrations">Occasions</a>
+        <a id="navPackages" href="#packages">Collections</a>
         <a id="navGallery" href="#gallery">Gallery</a>
         <a id="navEstimator" href="#estimator">Estimator</a>
       </nav>
@@ -1255,12 +1251,12 @@ footer {
           <span class="lang-arrow" aria-hidden="true">▾</span>
         </div>
 
-        <button type="button" data-open-booking class="btn-primary btn-pill header-book-desktop">
-          <span id="headerBookBtn">Book Consultation</span>
+        <button type="button" data-open-booking class="btn-gold btn-pill header-book-desktop">
+          <span id="headerBookBtn">Private Consultation</span>
         </button>
 
         <button type="button" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu" class="mobile-menu-btn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6" />
             <line x1="3" y1="12" x2="21" y2="12" />
             <line x1="3" y1="18" x2="21" y2="18" />
@@ -1272,125 +1268,167 @@ footer {
     <div id="mobileDrawer" class="hidden">
       <div class="container">
         <div class="mobile-nav-list">
-          <a id="mNavStory" href="#story-block" class="m-link">Salon</a>
-          <a id="mNavCelebrations" href="#celebrations" class="m-link">Universes</a>
-          <a id="mNavPackages" href="#packages" class="m-link">Packages</a>
+          <a id="mNavFilm" href="#cinema-reel" class="m-link">Atmosphere</a>
+          <a id="mNavStory" href="#story-block" class="m-link">Venue</a>
+          <a id="mNavCelebrations" href="#celebrations" class="m-link">Occasions</a>
+          <a id="mNavPackages" href="#packages" class="m-link">Collections</a>
           <a id="mNavGallery" href="#gallery" class="m-link">Gallery</a>
           <a id="mNavEstimator" href="#estimator" class="m-link">Estimator</a>
         </div>
-        <button type="button" data-open-booking class="btn-primary" style="width:100%;min-height:44px;">
-          <span id="mobileBookBtn">Book Consultation</span>
+        <button type="button" data-open-booking class="btn-gold" style="width:100%;">
+          <span id="mobileBookBtn">Private Consultation</span>
         </button>
       </div>
     </div>
   </header>
 
   <main id="top" style="flex:1;">
-    <!-- 1. VIDEO BANNER WITH TEXT OVERLAY ONLY -->
-    <section class="video-banner" aria-label="Intro video">
+    <!-- 1. FULL-BLEED HERO VIDEO (video_1.mp4) -->
+    <section class="hero-video-banner" aria-label="White Times atmosphere video">
       <video
-        id="introVideo"
-        src="128905-742901848_medium.mp4"
+        id="heroVideo"
+        src="video_1.mp4"
         autoplay
         loop
         muted
         playsinline
         preload="auto"
       ></video>
-      <canvas id="introFallbackCanvas" width="1280" height="720" class="hidden"></canvas>
-      <div class="video-banner-scrim"></div>
-      <div class="video-banner-overlay">
-        <h1 id="videoBannerTitle" class="font-display video-banner-title">
-          Opulent French Scenography, Candlelit Dining &amp; Editorial Shoots
+      <div class="hero-video-scrim"></div>
+      <div class="hero-video-content">
+        <span class="lux-eyebrow">
+          <span class="lux-eyebrow-diamond"></span>
+          <span id="heroBadge">White Times · Yerevan</span>
+        </span>
+
+        <h1 id="heroTitle" class="font-display hero-main-title">
+          Candlelit Elegance &amp; Timeless Celebrations
         </h1>
+
+        <p id="heroSubtitle" class="hero-main-sub">
+          Ivory floral arrangements, crystal stemware, warm tapered candles, and classic architectural moldings crafted for unforgettable receptions in Yerevan.
+        </p>
+
+        <div class="hero-cta-row">
+          <button type="button" data-open-booking class="btn-gold">
+            <span id="heroCtaPrimary">Reserve Your Date</span>
+          </button>
+          <a id="heroCtaSecondary" href="#cinema-reel" class="btn-outline-gold">
+            Watch the Film
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- 2. INTRO SECTION WITH PHOTO NEXT TO IT -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow-pill">
-            <span class="eyebrow-dot"></span>
-            <span id="heroBadge">Maximalist French Art de Vivre · @white_times</span>
-          </span>
+    <!-- 2. INTERACTIVE VIDEO & ATMOSPHERE REEL SECTION -->
+    <section id="cinema-reel" class="section-elevated">
+      <div class="container">
+        <span id="reelTag" class="section-tag">Inside White Times</span>
+        <h2 id="reelTitle" class="font-display section-h2">The Setting in Motion</h2>
+        <p id="reelDesc" class="section-lead">
+          Explore the hall before guests arrive—white cross-back chairs, crystal glassware, ivory roses, and warm candlelight across every table.
+        </p>
 
-          <h2 id="heroTitle" class="font-display hero-h2">
-            Opulent French Scenography, Candlelit Dining &amp; Editorial Shoots
-          </h2>
-
-          <div class="ornament-rule" aria-hidden="true">✦</div>
-
-          <p id="heroSubtitle" class="hero-sub">
-            From gilded banquets and intimate champagne salons to candlelit restaurant tables and couture photoshoots, we stage lush French-inspired worlds rich in velvet, brass, blooms, and dramatic light.
-          </p>
-
-          <div class="hero-cta-row">
-            <button type="button" data-open-booking class="btn-primary" style="min-height:46px;padding:0.65rem 1.45rem;">
-              <span id="heroCtaPrimary">Reserve Your Experience</span>
-            </button>
-            <a id="heroCtaSecondary" href="#slideshow" class="btn-secondary">
-              Explore Slideshow
-            </a>
+        <div class="cinema-grid">
+          <div class="cinema-main">
+            <div class="video-card">
+              <div class="video-frame-16x9">
+                <video
+                  id="featureReelVideo"
+                  src="video_1.mp4"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  controls
+                  preload="metadata"
+                ></video>
+                <span id="reelVideoBadge" class="video-badge-live">White Times · Reel</span>
+              </div>
+              <div class="video-card-body">
+                <h3 id="reelCardTitle" class="font-display" style="margin:0;font-size:1.55rem;font-weight:600;color:var(--ivory);line-height:1.2;">
+                  Candlelight, Crystal &amp; Ivory Florals
+                </h3>
+                <p id="reelCardSub" style="margin:0.4rem 0 0;font-size:0.85rem;font-weight:300;line-height:1.6;color:var(--muted);">
+                  Jump directly to a scene from the reception hall setup or let the reel play continuously.
+                </p>
+              </div>
+            </div>
           </div>
 
-          <div id="heroStats" class="hero-stats"></div>
-        </div>
+          <div class="cinema-side" style="display:flex;flex-direction:column;justify-content:space-between;">
+            <div>
+              <span id="chaptersLabel" class="section-tag" style="font-size:0.65rem;">Scene Chapters</span>
+              <div id="videoChapters" class="chapter-list"></div>
+            </div>
 
-        <div class="hero-visual">
-          <div class="hero-frame">
-            <div class="hero-showcase-media">
-              <img
-                id="heroShowcaseImg"
-                src="Screenshot 2026-11-18 002217.png"
-                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80'"
-                alt="Maximalist candlelit French event styling and gold accents"
-              />
+            <div style="margin-top:1.25rem;padding:1.15rem;border-radius:var(--r-md);border:1px solid var(--line);background:rgba(200,164,100,0.05);">
+              <p id="instagramCallout" style="margin:0;font-size:0.82rem;line-height:1.58;color:var(--cream);">
+                Follow our latest setups and celebration reels on Instagram at <strong style="color:var(--gold-light);">@white_times</strong>.
+              </p>
+              <a
+                href="https://www.instagram.com/white_times/?hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="instagramBtnLabel"
+                class="btn-outline-gold"
+                style="margin-top:0.85rem;width:100%;min-height:40px;font-size:0.72rem;"
+              >
+                Open @white_times on Instagram
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. PHOTO + TEXT EDITORIAL SPOTLIGHT -->
-    <section id="story-block" class="section-cream">
+    <!-- 3. VENUE STORY & SECONDARY AMBIENT VIDEO -->
+    <section id="story-block" class="section-dark">
       <div class="container spotlight-grid">
-        <div class="spotlight-photo-col">
-          <div class="spotlight-photo-card">
-            <img
-              id="storyPhotoImg"
-              src="Screenshot 2026-11-18 002155.png"
-              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=950&q=80'"
-              alt="Styled restaurant table and editorial scene with warm candlelight"
-            />
+        <div class="spotlight-media-col">
+          <div class="lux-frame">
+            <div class="lux-frame-inner">
+              <video
+                src="128905-742901848_medium.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+              ></video>
+            </div>
           </div>
         </div>
 
         <div class="spotlight-text-col" style="display:flex;flex-direction:column;gap:0.85rem;min-width:0;">
-          <span id="storyTag" class="section-tag">L'Art de Recevoir &amp; L'Image</span>
-          <h2 id="storyTitle" class="font-display section-h2">More Is More When Every Detail Shines</h2>
-          <p id="storyBody1" style="margin:0;font-size:0.94rem;line-height:1.7;color:var(--umber);">
-            Inspired by Parisian salons, châteaux dining rooms, and high-fashion editorial sets, we pair layered florals, gilded glassware, and theatrical candlelight for unforgettable celebrations, private dining nights, and campaign shoots.
+          <span id="storyTag" class="section-tag">Architectural Poise</span>
+          <h2 id="storyTitle" class="font-display section-h2">Designed for Unhurried Celebrations</h2>
+          <div class="gold-rule"></div>
+          <p id="storyBody1" style="margin:0;font-size:0.95rem;font-weight:300;line-height:1.72;color:var(--cream);">
+            On Gevorg Chaush Street in Yerevan, White Times pairs classic paneled walls, sheer drapery, and warm candlelight with attentive banquet service so hosts remain effortlessly present with their guests.
           </p>
-          <p id="storyBody2" style="margin:0;font-size:0.94rem;line-height:1.7;color:var(--umber);">
-            Whether hosting an opulent evening supper, styling a signature restaurant table, or directing a luxury photoshoot set, we curate every texture so the camera and your guests feel transported.
+          <p id="storyBody2" style="margin:0;font-size:0.95rem;font-weight:300;line-height:1.72;color:var(--muted);">
+            Every reception is composed around your guest list, table geometry, floral palette, and culinary rhythm.
           </p>
-          <div style="padding-top:0.35rem;">
-            <button type="button" data-open-booking class="btn-primary" style="min-height:44px;">
-              <span id="storyBookBtn">Book Private Consultation</span>
+
+          <div id="heroStats" class="hero-stats"></div>
+
+          <div style="padding-top:0.4rem;">
+            <button type="button" data-open-booking class="btn-gold">
+              <span id="storyBookBtn">Schedule a Private Viewing</span>
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. SLIDESHOW (3 MATCHING EVENT PHOTOS) -->
-    <section id="slideshow" class="section-salon">
+    <!-- 4. THREE-VIEW HIGH-RESOLUTION SLIDESHOW -->
+    <section id="slideshow" class="section-elevated">
       <div class="container">
         <span id="slideTag" class="section-tag">Visual Revue</span>
-        <h2 id="slideTitle" class="font-display section-h2">Three Acts of Maximalist Glamour</h2>
+        <h2 id="slideTitle" class="font-display section-h2">Three Signatures of White Times</h2>
         <p id="slideDesc" class="section-lead">
-          Step through three signature atmospheres—gilded banquets, candlelit restaurant tables, and editorial photoshoot sets.
+          Crisp high-resolution views of our banquet tables, floral compositions, and candlelit ambiance.
         </p>
 
         <div class="slideshow-shell">
@@ -1401,15 +1439,15 @@ footer {
 
           <div class="slideshow-footer">
             <div style="min-width:0;">
-              <h3 id="slideItemTitle" class="font-display" style="margin:0;font-size:1.45rem;font-weight:700;color:var(--espresso);line-height:1.2;"></h3>
-              <p id="slideItemCaption" style="margin:0.25rem 0 0;font-size:0.82rem;color:var(--umber);line-height:1.45;"></p>
+              <h3 id="slideItemTitle" class="font-display" style="margin:0;font-size:1.5rem;font-weight:600;color:var(--ivory);line-height:1.2;"></h3>
+              <p id="slideItemCaption" style="margin:0.3rem 0 0;font-size:0.83rem;font-weight:300;color:var(--muted);line-height:1.48;"></p>
             </div>
 
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem;">
               <div id="slideDots" class="slide-dots" role="group" aria-label="Choose slideshow photo"></div>
-              <div class="slide-arrows">
-                <button type="button" id="prevSlideBtn" class="btn-secondary" style="min-height:36px;padding:0.35rem 0.78rem;font-size:0.75rem;">←</button>
-                <button type="button" id="nextSlideBtn" class="btn-secondary" style="min-height:36px;padding:0.35rem 0.78rem;font-size:0.75rem;">→</button>
+              <div style="display:flex;align-items:center;gap:0.5rem;">
+                <button type="button" id="prevSlideBtn" class="btn-outline-gold" style="min-height:38px;padding:0.35rem 0.85rem;">←</button>
+                <button type="button" id="nextSlideBtn" class="btn-outline-gold" style="min-height:38px;padding:0.35rem 0.85rem;">→</button>
               </div>
             </div>
           </div>
@@ -1417,84 +1455,84 @@ footer {
       </div>
     </section>
 
-    <!-- Universes Section (Events, Restaurant & Photoshoots) -->
-    <section id="celebrations" class="section-cream">
+    <!-- 5. CELEBRATIONS -->
+    <section id="celebrations" class="section-dark">
       <div class="container">
-        <span id="celebTag" class="section-tag">Signature Universes</span>
-        <h2 id="celebTitle" class="font-display section-h2">Events, Fine Dining &amp; Editorial Sets</h2>
+        <span id="celebTag" class="section-tag">Signature Occasions</span>
+        <h2 id="celebTitle" class="font-display section-h2">Events Hosted at White Times</h2>
         <p id="celebDesc" class="section-lead">
-          Bespoke scenography across grand soirées, intimate restaurant tablescapes, and art-directed photoshoots.
+          Tailored seating geometry, floral styling, and service pacing for every milestone.
         </p>
 
         <div id="celebrationsGrid" class="celeb-grid"></div>
       </div>
     </section>
 
-    <!-- Packages Section -->
-    <section id="packages" class="section-salon">
+    <!-- 6. PACKAGES -->
+    <section id="packages" class="section-elevated">
       <div class="container">
         <span id="pkgTag" class="section-tag">Curated Collections</span>
-        <h2 id="pkgTitle" class="font-display section-h2">Production &amp; Styling Tiers</h2>
+        <h2 id="pkgTitle" class="font-display section-h2">Celebration Packages</h2>
         <p id="pkgSubtitle" class="section-lead">
-          Starting figures are approximate estimates and may vary based on guest count, venue or restaurant scale, custom floral and gold props, shoot hours, and production timeline.
+          Starting figures are approximate estimates and may vary based on guest count, hall selection, custom decor, menu choices, and event date.
         </p>
 
         <div id="packagesGrid" class="packages-grid"></div>
       </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="section-cream">
+    <!-- 7. HIGH-RESOLUTION GALLERY -->
+    <section id="gallery" class="section-dark">
       <div class="container">
         <div class="gallery-header">
           <div style="min-width:0;">
-            <span id="galleryTag" class="section-tag">Curated Archive · @white_times</span>
-            <h2 id="galleryTitle" class="font-display section-h2">Events, Table &amp; Photoshoot Scenes</h2>
+            <span id="galleryTag" class="section-tag">Curated Archive</span>
+            <h2 id="galleryTitle" class="font-display section-h2">Celebration Gallery</h2>
             <p id="galleryDesc" class="section-lead">
-              Filter by universe—events, restaurant dining, or photoshoots—and click any scene to inspect details.
+              Filter by celebration type and select any photograph to inspect details.
             </p>
           </div>
 
-          <div id="galleryFilterBar" class="filter-bar" role="group" aria-label="Filter gallery by universe"></div>
+          <div id="galleryFilterBar" class="filter-bar" role="group" aria-label="Filter gallery by celebration type"></div>
         </div>
 
         <div id="galleryGrid" class="gallery-grid"></div>
       </div>
     </section>
 
-    <!-- Estimator Section -->
-    <section id="estimator" class="section-salon">
+    <!-- 8. BUDGET ESTIMATOR -->
+    <section id="estimator" class="section-elevated">
       <div class="container">
-        <span id="estTag" class="section-tag">Interactive Budget Guide</span>
-        <h2 id="estTitle" class="font-display section-h2">Production &amp; Event Estimator</h2>
+        <span id="estTag" class="section-tag">Interactive Planning Guide</span>
+        <h2 id="estTitle" class="font-display section-h2">Event Budget Estimator</h2>
         <p id="estDesc" class="section-lead">
-          Adjust your universe, tier, guest or crew count, and optional enhancements to preview an estimated range.
+          Configure celebration format, collection tier, guest count, and optional enhancements to preview a preliminary range.
         </p>
 
         <div class="disclaimer-box">
-          <strong id="estDisclaimerStrong">Estimate Notice:</strong>
+          <strong id="estDisclaimerStrong" style="color:var(--gold-light);">Estimate Notice:</strong>
           <span id="estDisclaimerText">
-            All figures shown are preliminary planning estimates only and are subject to change after venue or restaurant walkthroughs, seasonal floral sourcing, custom set fabrication, and final guest or crew confirmation.
+            All figures shown are preliminary planning estimates only and are subject to change after consultation, hall availability check, seasonal menu or floral selection, and final guest count confirmation.
           </span>
         </div>
 
-        <div class="estimator-card" style="margin-top:1.25rem;">
-          <div class="est-left" style="display:flex;flex-direction:column;gap:1.1rem;">
+        <div class="estimator-card" style="margin-top:1.35rem;">
+          <div class="est-left" style="display:flex;flex-direction:column;gap:1.15rem;">
             <div class="form-grid-2">
               <div>
-                <label id="estTypeLabel" for="estEventType" class="field-label">Universe / Format</label>
+                <label id="estTypeLabel" for="estEventType" class="field-label">Celebration Type</label>
                 <select id="estEventType" class="field-select"></select>
               </div>
               <div>
-                <label id="estPkgLabel" for="estPackageTier" class="field-label">Service Tier</label>
+                <label id="estPkgLabel" for="estPackageTier" class="field-label">Package Tier</label>
                 <select id="estPackageTier" class="field-select"></select>
               </div>
             </div>
 
             <div class="form-grid-2">
               <div>
-                <label id="estGuestsLabel" for="estGuests" class="field-label">Guests / Shoot &amp; Dining Size</label>
-                <input id="estGuests" type="number" min="4" max="600" step="2" value="60" class="field-input" />
+                <label id="estGuestsLabel" for="estGuests" class="field-label">Estimated Guests</label>
+                <input id="estGuests" type="number" min="10" max="600" step="5" value="80" class="field-input" />
               </div>
               <div>
                 <label id="estCurrencyLabel" for="estCurrency" class="field-label">Display Currency</label>
@@ -1514,10 +1552,10 @@ footer {
           <div class="est-right">
             <div class="est-summary-box">
               <span id="estSummaryTag" class="section-tag">Estimated Range</span>
-              <div id="estTotalDisplay" class="font-display" style="font-size:2.1rem;font-weight:700;color:var(--velvet-wine);line-height:1.15;overflow-wrap:break-word;"></div>
-              <p id="estBreakdownNote" style="margin:0;font-size:0.78rem;line-height:1.5;color:var(--umber);"></p>
-              <div style="border-top:1px solid var(--line-gold);padding-top:0.85rem;display:flex;flex-direction:column;gap:0.5rem;">
-                <button type="button" id="applyEstimateToInquiryBtn" class="btn-primary" style="width:100%;min-height:44px;">
+              <div id="estTotalDisplay" class="font-display" style="font-size:2.15rem;font-weight:600;color:var(--gold-light);line-height:1.15;overflow-wrap:break-word;"></div>
+              <p id="estBreakdownNote" style="margin:0;font-size:0.8rem;font-weight:300;line-height:1.55;color:var(--cream);"></p>
+              <div style="border-top:1px solid var(--line);padding-top:0.95rem;">
+                <button type="button" id="applyEstimateToInquiryBtn" class="btn-gold" style="width:100%;">
                   <span id="estApplyBtnLabel">Use Estimate in Consultation Request</span>
                 </button>
               </div>
@@ -1532,26 +1570,26 @@ footer {
   <footer>
     <div class="container footer-grid">
       <div style="min-width:0;">
-        <p class="font-display" style="margin:0;font-size:1.45rem;font-weight:700;font-style:italic;color:var(--espresso);">Maison White &amp; Or</p>
-        <p id="footerTagline" style="margin:0.35rem 0 0;color:var(--umber);line-height:1.55;">
-          Maximalist French event design, candlelit restaurant styling, and editorial photoshoot direction.
+        <p class="font-display" style="margin:0;font-size:1.55rem;font-weight:600;font-style:italic;color:var(--ivory);">White Times</p>
+        <p id="footerTagline" style="margin:0.4rem 0 0;color:var(--muted);line-height:1.6;">
+          Luxury banquet hall and event venue in Yerevan crafted for memorable celebrations.
         </p>
         <div id="footerSocials" class="footer-socials" aria-label="Social media"></div>
       </div>
       <div style="min-width:0;">
-        <p id="footerContactHeading" style="margin:0;font-weight:700;color:var(--espresso);">Salon &amp; Bookings</p>
-        <p id="footerLocation" style="margin:0.35rem 0 0;color:var(--umber);line-height:1.55;">28 Sayat-Nova Ave, Yerevan · @white_times</p>
-        <p style="margin:0.2rem 0 0;color:var(--velvet-wine);font-weight:600;">bonjour@maisonwhiteor.am</p>
+        <p id="footerContactHeading" style="margin:0;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-size:0.72rem;color:var(--gold-light);">Venue &amp; Bookings</p>
+        <p id="footerLocation" style="margin:0.45rem 0 0;color:var(--cream);line-height:1.6;">12/3 Gevorg Chaush St, Yerevan</p>
+        <p style="margin:0.25rem 0 0;color:var(--gold);font-weight:500;">events@whitetimes.am</p>
       </div>
       <div style="min-width:0;">
-        <p id="footerNoticeHeading" style="margin:0;font-weight:700;color:var(--espresso);">Planning Note</p>
-        <p id="footerNoticeText" style="margin:0.35rem 0 0;color:var(--umber);line-height:1.55;">
+        <p id="footerNoticeHeading" style="margin:0;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-size:0.72rem;color:var(--gold-light);">Planning Note</p>
+        <p id="footerNoticeText" style="margin:0.45rem 0 0;color:var(--muted);line-height:1.6;">
           All package prices and calculator figures are approximate estimates and may vary after consultation.
         </p>
       </div>
     </div>
     <div class="footer-bottom">
-      <span id="footerCopyright">© 2026 Maison White &amp; Or · Inspired by @white_times. All rights reserved.</span>
+      <span id="footerCopyright">© 2026 White Times · Yerevan. All rights reserved.</span>
     </div>
   </footer>
 
@@ -1560,15 +1598,15 @@ footer {
     <div class="modal-card sm">
       <div class="modal-head">
         <div style="min-width:0;">
-          <span id="celebModalTag" class="section-tag">Universe Profile</span>
-          <h3 id="celebModalTitle" class="font-display" style="margin:0.2rem 0 0;font-size:1.55rem;font-weight:700;color:var(--espresso);line-height:1.2;"></h3>
+          <span id="celebModalTag" class="section-tag">Celebration Profile</span>
+          <h3 id="celebModalTitle" class="font-display" style="margin:0.25rem 0 0;font-size:1.6rem;font-weight:600;color:var(--ivory);line-height:1.2;"></h3>
         </div>
         <button type="button" id="closeCelebModalBtn" class="close-btn" aria-label="Close modal">✕</button>
       </div>
-      <p id="celebModalDesc" style="margin:0;font-size:0.875rem;line-height:1.65;color:var(--umber);"></p>
-      <div style="display:flex;justify-content:flex-end;gap:0.65rem;padding-top:0.25rem;">
-        <button type="button" id="celebModalBookBtn" class="btn-primary">
-          <span id="celebModalBookLabel">Request This Universe</span>
+      <p id="celebModalDesc" style="margin:0;font-size:0.9rem;font-weight:300;line-height:1.68;color:var(--cream);"></p>
+      <div style="display:flex;justify-content:flex-end;gap:0.65rem;padding-top:0.35rem;">
+        <button type="button" id="celebModalBookBtn" class="btn-gold">
+          <span id="celebModalBookLabel">Request This Celebration</span>
         </button>
       </div>
     </div>
@@ -1580,17 +1618,17 @@ footer {
       <div class="modal-head">
         <div style="min-width:0;">
           <span id="galleryModalCategory" class="section-tag"></span>
-          <h3 id="galleryModalTitle" class="font-display" style="margin:0.2rem 0 0;font-size:1.5rem;font-weight:700;color:var(--espresso);line-height:1.2;"></h3>
+          <h3 id="galleryModalTitle" class="font-display" style="margin:0.25rem 0 0;font-size:1.55rem;font-weight:600;color:var(--ivory);line-height:1.2;"></h3>
         </div>
         <button type="button" id="closeGalleryModalBtn" class="close-btn" aria-label="Close preview">✕</button>
       </div>
-      <div style="border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line-gold);aspect-ratio:16/10;background:var(--parchment-deep);">
+      <div style="border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:#090807;">
         <img id="galleryModalImg" src="" alt="" style="width:100%;height:100%;object-fit:cover;display:block;" />
       </div>
-      <p id="galleryModalCaption" style="margin:0;font-size:0.875rem;line-height:1.6;color:var(--umber);"></p>
-      <div style="display:flex;justify-content:flex-end;gap:0.65rem;padding-top:0.25rem;">
-        <button type="button" id="galleryModalBookBtn" class="btn-primary">
-          <span id="galleryModalBookLabel">Inquire About This Look</span>
+      <p id="galleryModalCaption" style="margin:0;font-size:0.88rem;font-weight:300;line-height:1.65;color:var(--cream);"></p>
+      <div style="display:flex;justify-content:flex-end;gap:0.65rem;padding-top:0.35rem;">
+        <button type="button" id="galleryModalBookBtn" class="btn-gold">
+          <span id="galleryModalBookLabel">Inquire About This Style</span>
         </button>
       </div>
     </div>
@@ -1602,15 +1640,15 @@ footer {
       <div class="modal-head">
         <div style="min-width:0;">
           <span id="bookingModalTag" class="section-tag">Private Consultation</span>
-          <h3 id="bookingModalTitle" class="font-display" style="margin:0.2rem 0 0;font-size:1.55rem;font-weight:700;color:var(--espresso);line-height:1.2;">Book a Salon Consultation</h3>
+          <h3 id="bookingModalTitle" class="font-display" style="margin:0.25rem 0 0;font-size:1.6rem;font-weight:600;color:var(--ivory);line-height:1.2;">Book a Venue Consultation</h3>
         </div>
         <button type="button" id="closeBookingModalBtn" class="close-btn" aria-label="Close booking form">✕</button>
       </div>
 
-      <form id="bookingForm" style="display:flex;flex-direction:column;gap:0.85rem;">
+      <form id="bookingForm" style="display:flex;flex-direction:column;gap:0.9rem;">
         <div>
           <label id="bookNameLabel" for="bookName" class="field-label">Your Name</label>
-          <input id="bookName" type="text" required placeholder="Camille Laurent" class="field-input" />
+          <input id="bookName" type="text" required placeholder="Narek Vardanyan" class="field-input" />
         </div>
 
         <div class="form-grid-2">
@@ -1626,23 +1664,23 @@ footer {
 
         <div class="form-grid-2">
           <div>
-            <label id="bookEventLabel" for="bookEventType" class="field-label">Universe / Format</label>
+            <label id="bookEventLabel" for="bookEventType" class="field-label">Celebration Type</label>
             <select id="bookEventType" class="field-select"></select>
           </div>
           <div>
-            <label id="bookTierLabel" for="bookTier" class="field-label">Preferred Tier</label>
+            <label id="bookTierLabel" for="bookTier" class="field-label">Preferred Package</label>
             <select id="bookTier" class="field-select"></select>
           </div>
         </div>
 
         <div>
           <label id="bookNotesLabel" for="bookNotes" class="field-label">Notes &amp; Estimate Reference</label>
-          <textarea id="bookNotes" rows="3" placeholder="Share guest count, restaurant or photoshoot ideas, or vision..." class="field-textarea"></textarea>
+          <textarea id="bookNotes" rows="3" placeholder="Share guest count, special requests, or vision..." class="field-textarea"></textarea>
         </div>
 
-        <div id="bookingConfirmation" class="hidden" style="border-radius:0.85rem;background:var(--gold-tint);border:1px solid var(--line-gold);padding:0.85rem;font-size:0.8125rem;line-height:1.5;color:var(--velvet-wine);font-weight:600;"></div>
+        <div id="bookingConfirmation" class="hidden" style="border-radius:0.75rem;background:var(--gold-soft);border:1px solid var(--line);padding:0.85rem;font-size:0.82rem;line-height:1.55;color:var(--gold-light);font-weight:500;"></div>
 
-        <button type="submit" id="bookingSubmitBtn" class="btn-primary" style="width:100%;min-height:44px;">
+        <button type="submit" id="bookingSubmitBtn" class="btn-gold" style="width:100%;">
           Send Consultation Request
         </button>
       </form>
@@ -1652,89 +1690,82 @@ footer {
   <script>
     const SLIDESHOW_PHOTOS = [
       {
-        url: 'Screenshot 2026-11-18 002217.png',
-        fallback: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+        url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85',
         titles: {
-          en: 'Gilded Soirées & Maximalist Banquets',
-          hy: 'Ոսկեզօծ Երեկոներ և Շքեղ Ընդունելություն',
-          ru: 'Золотые Вечера и Пышные Банкеты'
+          en: 'Candlelit Reception Tables & Ivory Florals',
+          hy: 'Մոմավառ Սեղաններ և Փղոսկրյա Ծաղիկներ',
+          ru: 'Банкетные Столы при Свечах и Флористика'
         },
         captions: {
-          en: 'Abundant florals, brass candlesticks, and dramatic French salon styling.',
-          hy: 'Ճոխ ծաղկային ձևավորում, ոսկեզօծ մոմակալներ և ֆրանսիական սրահի շքեղություն։',
-          ru: 'Пышная флористика, золотые канделябры и театральная эстетика французского салона.'
+          en: 'Crisp table linens, crystal stemware, and elevated ivory floral centerpieces.',
+          hy: 'Նրբաճաշակ սփռոցներ, բյուրեղապակյա բաժակներ և փղոսկրյա ծաղկային կոմպոզիցիաներ։',
+          ru: 'Изысканный текстиль, хрустальные бокалы и цветочные композиции в оттенке слоновой кости.'
         }
       },
       {
-        url: 'Screenshot 2026-11-18 002155.png',
-        fallback: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80',
+        url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=85',
         titles: {
-          en: 'Candlelit Restaurant & Supper Tables',
-          hy: 'Ռեստորանային Սեղաններ և Մոմերի Լույս',
-          ru: 'Ресторанные Столы и Ужины при Свечах'
+          en: 'Banquet Dining Hall & Architectural Warmth',
+          hy: 'Հանդիսությունների Սրահ և Ջերմ Ճարտարապետություն',
+          ru: 'Банкетный Зал и Тёплая Архитектура'
         },
         captions: {
-          en: 'Crystal stemware, vintage porcelain, and intimate gastronomic table settings.',
-          hy: 'Բյուրեղապակե գավաթներ, ճենապակի և ռեստորանային ջերմ սեղանի ձևավորում։',
-          ru: 'Хрусталь, винтажный фарфор и камерная сервировка для гастрономических вечеров.'
+          en: 'Balanced table spacing and soft golden lighting tailored for wedding receptions.',
+          hy: 'Սեղանների ներդաշնակ դասավորություն և ոսկեգույն մեղմ լուսավորություն։',
+          ru: 'Гармоничная рассадка и мягкий золотистый свет для свадебных приёмов.'
         }
       },
       {
-        url: 'Screenshot 2026-11-18 002130.png',
-        fallback: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80',
+        url: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=85',
         titles: {
-          en: 'Editorial Photoshoot Sets & Couture Frames',
-          hy: 'Ֆոտոսեսիաների Դեկորացիաներ և Կադրեր',
-          ru: 'Декорации для Съёмок и Эдиториал-Кадры'
+          en: 'Evening Toast & Private Celebration Setting',
+          hy: 'Երեկոյան Բաժակաճառ և Մասնավոր Տոն',
+          ru: 'Вечерний Тост и Атмосфера Торжества'
         },
         captions: {
-          en: 'Sculpted drapery, layered props, and painterly lighting for campaigns and portraits.',
-          hy: 'Քանդակային վարագույրներ, բազմաշերտ ռեկվիզիտ և լուսային լուծումներ ֆոտոսեսիաների համար։',
-          ru: 'Драпировки, фактурный реквизит и выразительный свет для fashion- и портретных съёмок.'
+          en: 'Refined place settings prepared for unhurried conversation and milestone moments.',
+          hy: 'Խնամքով պատրաստված սեղաններ՝ հանգիստ զրույցի և կարևոր պահերի համար։',
+          ru: 'Безупречная сервировка для тёплого общения и памятных событий.'
         }
       }
     ];
 
     const GALLERY_ITEMS = [
       {
-        category: 'events',
-        url: 'Screenshot 2026-11-18 002217.png',
-        fallback: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80',
-        titles: { en: 'Château Banquet & Gold Candelabra', hy: 'Շքեղ Բանկետ և Ոսկե Մոմակալներ', ru: 'Банкет в Стиле Шато и Золото' },
-        captions: { en: 'Maximalist table florals, antique gold accents, and evening glamour.', hy: 'Ճոխ ծաղկային կոմպոզիցիաներ, ոսկեգույն շեշտադրումներ և երեկոյան փայլ։', ru: 'Пышная флористика, античное золото и вечерний блеск.' }
+        category: 'weddings',
+        url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85',
+        titles: { en: 'Ivory Rose & Taper Candle Table', hy: 'Փղոսկրյա Վարդեր և Մոմեր', ru: 'Стол с Розами Айвори и Свечами' },
+        captions: { en: 'Full banquet table styling with crystal stemware and soft candlelight.', hy: 'Բանկետային սեղանի ձևավորում՝ բյուրեղապակյա բաժակներով և մոմերի լույսով։', ru: 'Сервировка банкетного стола с хрусталём и высокими свечами.' }
       },
       {
-        category: 'restaurant',
-        url: 'Screenshot 2026-11-18 002155.png',
-        fallback: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80',
-        titles: { en: 'Bistro Salon & Candlelit Table', hy: 'Ռեստորանային Սրահի Սեղան', ru: 'Сервировка Ресторанного Стола' },
-        captions: { en: 'Warm dining room styling for signature menus, wine nights, and private tables.', hy: 'Ջերմ ռեստորանային ձևավորում՝ հատուկ երեկոների և ընթրիքների համար։', ru: 'Атмосферная сервировка для дегустаций, винных вечеров и закрытых столов.' }
+        category: 'weddings',
+        url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85',
+        titles: { en: 'Grand Wedding Reception Hall', hy: 'Հարսանեկան Ընդունելության Սրահ', ru: 'Главный Свадебный Зал' },
+        captions: { en: 'Layered floral arrangements and classic seating for wedding receptions.', hy: 'Բազմաշերտ ծաղկային կոմպոզիցիաներ և դասական դասավորություն։', ru: 'Многослойная флористика и классическая рассадка гостей.' }
       },
       {
-        category: 'photoshoots',
-        url: 'Screenshot 2026-11-18 002130.png',
-        fallback: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80',
-        titles: { en: 'Boudoir & Editorial Shoot Set', hy: 'Ֆոտոսեսիայի Դեկորացիա', ru: 'Съёмочный Сет в Стиле Эдиториал' },
-        captions: { en: 'Rich textures and curated props crafted for editorial and brand photography.', hy: 'Հարուստ ֆակտուրաներ և ռեկվիզիտ՝ բրենդային ու գեղարվեստական նկարահանումների համար։', ru: 'Богатые фактуры и реквизит для имиджевых и портретных съёмок.' }
+        category: 'private',
+        url: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85',
+        titles: { en: 'Intimate Candlelit Dinner', hy: 'Մոմավառ Ընտանեկան Ընթրիք', ru: 'Камерный Ужин при Свечах' },
+        captions: { en: 'Warm evening ambiance tailored for anniversaries and family gatherings.', hy: 'Ջերմ երեկոյան մթնոլորտ՝ հոբելյանների և ընտանեկան հանդիպումների համար։', ru: 'Тёплая вечерняя атмосфера для юбилеев и семейных встреч.' }
       },
       {
-        category: 'events',
-        url: 'Screenshot 2026-11-18 002115.png',
-        fallback: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80',
-        titles: { en: 'Velvet & Gold Celebration Corner', hy: 'Թավշյա և Ոսկե Տոնական Գոտի', ru: 'Бархатная и Золотая Фотозона' },
-        captions: { en: 'Statement celebration backdrop with warm golden highlights.', hy: 'Տպավորիչ տոնական անկյուն՝ ջերմ ոսկեգույն շեշտադրումներով։', ru: 'Эффектная праздничная постановка с тёплыми золотыми акцентами.' }
+        category: 'private',
+        url: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1400&q=85',
+        titles: { en: 'Floral Centerpiece & Crystal Detail', hy: 'Ծաղկային Կենտրոն և Բյուրեղապակի', ru: 'Цветочный Центр и Хрусталь' },
+        captions: { en: 'White and blush florals paired with fine porcelain and glassware.', hy: 'Սպիտակ և նուրբ վարդագույն ծաղիկներ՝ նրբաճաշակ սպասքի հետ։', ru: 'Белые и пудровые цветы в сочетании с фарфором и хрусталём.' }
       },
       {
-        category: 'restaurant',
-        url: 'https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=80',
-        titles: { en: 'Evening Supper & Lounge Ambience', hy: 'Երեկոյան Ընթրիք և Լաունջ', ru: 'Вечерний Ужин и Лаунж' },
-        captions: { en: 'Moody evening lighting and refined hospitality flow for guests.', hy: 'Երեկոյան ջերմ լուսավորություն և նրբաճաշակ միջավայր հյուրերի համար։', ru: 'Вечерний свет и изысканная атмосфера для гостей.' }
+        category: 'galas',
+        url: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1400&q=85',
+        titles: { en: 'Evening Gala & Champagne Service', hy: 'Երեկոյան Գալա և Շամպայն', ru: 'Вечерний Гала-Приём' },
+        captions: { en: 'Coordinated evening lighting and hospitality flow for gala receptions.', hy: 'Երեկոյան լուսավորություն և սահուն սպասարկում՝ գալա ընդունելությունների համար։', ru: 'Выверенный вечерний свет и сервис для торжественных приёмов.' }
       },
       {
-        category: 'photoshoots',
-        url: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80',
-        titles: { en: 'Romantic Floral & Gold Portrait Set', hy: 'Ծաղկային և Ոսկե Դիմանկարային Սեթ', ru: 'Цветочный и Золотой Кадр' },
-        captions: { en: 'Lush floral framing and warm natural light for portrait sessions.', hy: 'Ճոխ ծաղկային շրջանակ և ջերմ լույս՝ դիմանկարային նկարահանումների համար։', ru: 'Пышное цветочное обрамление и тёплый свет для съёмок.' }
+        category: 'galas',
+        url: 'https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=1400&q=85',
+        titles: { en: 'Sheer Drapery & Golden Glow', hy: 'Նուրբ Վարագույրներ և Ոսկե Լույս', ru: 'Лёгкий Текстиль и Золотой Свет' },
+        captions: { en: 'Soft architectural drapery framing the celebration hall at dusk.', hy: 'Նուրբ վարագույրներ և ջերմ լուսավորություն՝ երեկոյան սրահում։', ru: 'Воздушная драпировка и тёплое освещение вечернего зала.' }
       }
     ];
 
@@ -1742,415 +1773,460 @@ footer {
       {
         id: 'instagram',
         href: 'https://www.instagram.com/white_times/?hl=en',
-        svg: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>'
+        svg: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>'
       },
       {
         id: 'telegram',
         href: 'https://t.me/Lusvard_Arakelyan',
-        svg: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>'
+        svg: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>'
       },
       {
         id: 'facebook',
         href: 'https://facebook.com',
-        svg: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>'
+        svg: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>'
       }
     ];
 
     const TRANSLATIONS = {
       en: {
-        pageTitle: 'Maison White & Or — Maximalist French Events, Dining & Editorial Shoots',
-        brandSub: 'French Salon · Events · Table · Shoots',
-        navStory: 'Salon',
-        navCelebrations: 'Universes',
-        navPackages: 'Packages',
+        pageTitle: 'White Times — Luxury Banquet Hall & Private Celebrations · Yerevan',
+        brandSub: 'Banquet Hall & Events · Yerevan',
+        navFilm: 'Atmosphere',
+        navStory: 'Venue',
+        navCelebrations: 'Occasions',
+        navPackages: 'Collections',
         navGallery: 'Gallery',
         navEstimator: 'Estimator',
-        headerBookBtn: 'Book Consultation',
-        mobileBookBtn: 'Book Consultation',
-        heroBadge: 'Maximalist French Art de Vivre · @white_times',
-        heroTitle: 'Opulent French Scenography, Candlelit Dining & Editorial Shoots',
-        heroSubtitle: 'From gilded banquets and intimate champagne salons to candlelit restaurant tables and couture photoshoots, we stage lush French-inspired worlds rich in velvet, brass, blooms, and dramatic light.',
-        heroCtaPrimary: 'Reserve Your Experience',
-        heroCtaSecondary: 'Explore Slideshow',
-        heroStats: [
-          { num: '3', lbl: 'Signature Universes' },
-          { num: '180+', lbl: 'Styled Sets & Events' },
-          { num: '3', lbl: 'Production Tiers' }
+        headerBookBtn: 'Private Consultation',
+        mobileBookBtn: 'Private Consultation',
+        heroBadge: 'White Times · Yerevan',
+        heroTitle: 'Candlelit Elegance & Timeless Celebrations',
+        heroSubtitle: 'Ivory floral arrangements, crystal stemware, warm tapered candles, and classic architectural moldings crafted for unforgettable receptions in Yerevan.',
+        heroCtaPrimary: 'Reserve Your Date',
+        heroCtaSecondary: 'Watch the Film',
+        reelTag: 'Inside White Times',
+        reelTitle: 'The Setting in Motion',
+        reelDesc: 'Explore the hall before guests arrive—white cross-back chairs, crystal glassware, ivory roses, and warm candlelight across every table.',
+        reelVideoBadge: 'White Times · Reel',
+        reelCardTitle: 'Candlelight, Crystal & Ivory Florals',
+        reelCardSub: 'Jump directly to a scene from the reception hall setup or let the reel play continuously.',
+        chaptersLabel: 'Scene Chapters',
+        chapters: [
+          { time: 0, code: '00:00', title: 'Crystal & Table Architecture', desc: 'Round reception tables, cross-back chairs, and classic wall moldings' },
+          { time: 10, code: '00:10', title: 'Ivory Roses & Botanical Detail', desc: 'Close-up of white waxflowers, blush roses, and sheer drapery' },
+          { time: 20, code: '00:20', title: 'Taper Candles & Evening Glow', desc: 'Lit silver candelabra and warm ambient lighting across the hall' }
         ],
-        storyTag: "L'Art de Recevoir & L'Image",
-        storyTitle: 'More Is More When Every Detail Shines',
-        storyBody1: 'Inspired by Parisian salons, châteaux dining rooms, and high-fashion editorial sets, we pair layered florals, gilded glassware, and theatrical candlelight for unforgettable celebrations, private dining nights, and campaign shoots.',
-        storyBody2: 'Whether hosting an opulent evening supper, styling a signature restaurant table, or directing a luxury photoshoot set, we curate every texture so the camera and your guests feel transported.',
-        storyBookBtn: 'Book Private Consultation',
+        instagramCallout: 'Follow our latest setups and celebration reels on Instagram at @white_times.',
+        instagramBtnLabel: 'Open @white_times on Instagram',
+        storyTag: 'Architectural Poise',
+        storyTitle: 'Designed for Unhurried Celebrations',
+        storyBody1: 'On Gevorg Chaush Street in Yerevan, White Times pairs classic paneled walls, sheer drapery, and warm candlelight with attentive banquet service so hosts remain effortlessly present with their guests.',
+        storyBody2: 'Every reception is composed around your guest list, table geometry, floral palette, and culinary rhythm.',
+        heroStats: [
+          { num: '3', lbl: 'Signature Tiers' },
+          { num: '180+', lbl: 'Events Hosted' },
+          { num: '5', lbl: 'Occasion Formats' }
+        ],
+        storyBookBtn: 'Schedule a Private Viewing',
         slideTag: 'Visual Revue',
-        slideTitle: 'Three Acts of Maximalist Glamour',
-        slideDesc: 'Step through three signature atmospheres—gilded banquets, candlelit restaurant tables, and editorial photoshoot sets.',
-        slideDotLabels: ['Banquet', 'Restaurant', 'Photoshoot'],
-        celebTag: 'Signature Universes',
-        celebTitle: 'Events, Fine Dining & Editorial Sets',
-        celebDesc: 'Bespoke scenography across grand soirées, intimate restaurant tablescapes, and art-directed photoshoots.',
+        slideTitle: 'Three Signatures of White Times',
+        slideDesc: 'Crisp high-resolution views of our banquet tables, floral compositions, and candlelit ambiance.',
+        slideDotLabels: ['Tables', 'Hall', 'Evening'],
+        celebTag: 'Signature Occasions',
+        celebTitle: 'Events Hosted at White Times',
+        celebDesc: 'Tailored seating geometry, floral styling, and service pacing for every milestone.',
         celebrations: [
-          { id: 'events', title: 'Grand Events & Soirées', tag: 'Events', desc: 'Maximalist weddings, milestone anniversaries, and gilded evening receptions with dramatic floral and candle scenography.' },
-          { id: 'restaurant', title: 'Restaurant & Supper Styling', tag: 'Restaurant', desc: 'Candlelit dining tables, seasonal culinary staging, wine dinners, and intimate restaurant table transformations.' },
-          { id: 'photoshoots', title: 'Editorial Photoshoots', tag: 'Photoshoots', desc: 'Art-directed studio and location sets with French drapery, vintage props, florals, and camera-ready lighting.' },
-          { id: 'proposals', title: 'Champagne Proposals', tag: 'Intimate Events', desc: 'Romantic candlelit setups and private salon styling crafted for unforgettable proposal moments.' },
-          { id: 'galas', title: 'Salon Galas & Launches', tag: 'Production', desc: 'Cohesive spatial styling, guest flow, and luxury ambiance for brand launches and evening galas.' }
+          { id: 'weddings', title: 'Weddings & Receptions', tag: 'Flagship', desc: 'Full-evening wedding receptions with tailored guest seating, ivory floral styling, and dedicated hospitality coordination.' },
+          { id: 'proposals', title: 'Proposals & Anniversaries', tag: 'Intimate', desc: 'Private, candlelit settings crafted for milestone anniversaries and romantic proposals.' },
+          { id: 'birthdays', title: 'Milestone Birthdays', tag: 'Celebration', desc: 'Custom table layouts, curated dining pacing, and welcoming spaces for family and friends.' },
+          { id: 'private', title: 'Private Family Dinners', tag: 'Gatherings', desc: 'Intimate dining setups designed for unhurried conversation and attentive service.' },
+          { id: 'galas', title: 'Galas & Evening Gatherings', tag: 'Events', desc: 'Cohesive spatial layout, lighting cues, and smooth guest flow for formal evening occasions.' }
         ],
         pkgTag: 'Curated Collections',
-        pkgTitle: 'Production & Styling Tiers',
-        pkgSubtitle: 'Starting figures are approximate estimates and may vary based on guest count, venue or restaurant scale, custom floral and gold props, shoot hours, and production timeline.',
+        pkgTitle: 'Celebration Packages',
+        pkgSubtitle: 'Starting figures are approximate estimates and may vary based on guest count, hall selection, custom decor, menu choices, and event date.',
         packages: [
           {
             id: 'essence',
-            name: 'Salon & Shoot Essence',
-            badge: 'Tables & Shoots',
-            estLabel: 'Est. from 1,400,000 ֏ (~$3,600)',
-            baseAmd: 1400000,
-            desc: 'Tailored for restaurant table styling, editorial photoshoot sets, or intimate candlelit gatherings.',
-            features: ['Moodboard & maximalist prop curation', 'Floral, candle & table styling', 'Lighting balance for guests or camera', 'On-site styling & teardown']
+            name: 'Salon Essence',
+            badge: 'Intimate Gatherings',
+            estLabel: 'Est. from 1,500,000 ֏ (~$3,850)',
+            baseAmd: 1500000,
+            desc: 'Designed for smaller private gatherings, anniversaries, and intimate celebrations.',
+            features: ['Curated table & hall setup', 'Core floral & candle accents', 'Dedicated host & service team', 'Setup & post-event reset']
           },
           {
             id: 'signature',
-            name: 'Maison Signature',
+            name: 'White Times Signature',
             badge: 'Most Requested',
             featured: true,
-            estLabel: 'Est. from 3,800,000 ֏ (~$9,750)',
-            baseAmd: 3800000,
-            desc: 'Full French-inspired styling for celebrations, private restaurant buyouts, and multi-look editorial productions.',
-            features: ['Full scenography & multi-zone layout', 'Lush blooms, gold accents & linens', 'Vendor & shoot schedule coordination', 'Dedicated on-site direction']
+            estLabel: 'Est. from 4,200,000 ֏ (~$10,770)',
+            baseAmd: 4200000,
+            desc: 'Our complete celebration collection for weddings, milestone birthdays, and full-evening events.',
+            features: ['Full hall & table styling', 'Layered floral & candelabra accents', 'Menu & evening schedule coordination', 'On-site senior event coordinator']
           },
           {
             id: 'vespera-grand',
-            name: 'Grand Château Production',
-            badge: 'Bespoke Maximalist',
-            estLabel: 'Est. from 7,800,000 ֏ (~$20,000)',
-            baseAmd: 7800000,
-            desc: 'End-to-end luxury production for large events, grand dining installations, and full-day campaign sets.',
-            features: ['Custom statement builds & abundant florals', 'Full creative & production direction', 'Multi-camera / lighting coordination', 'Senior styling team on site']
+            name: 'Grand Reception',
+            badge: 'Full Production',
+            estLabel: 'Est. from 8,500,000 ֏ (~$21,795)',
+            baseAmd: 8500000,
+            desc: 'Expanded production for large guest counts, custom staging, and multi-zone celebrations.',
+            features: ['Custom entry & focal installations', 'Abundant floral & lighting design', 'Full vendor & timeline management', 'Senior hospitality & operations team']
           }
         ],
-        pkgCta: 'Select Tier',
-        galleryTag: 'Curated Archive · @white_times',
-        galleryTitle: 'Events, Table & Photoshoot Scenes',
-        galleryDesc: 'Filter by universe—events, restaurant dining, or photoshoots—and click any scene to inspect details.',
+        pkgCta: 'Select Collection',
+        galleryTag: 'Curated Archive',
+        galleryTitle: 'Celebration Gallery',
+        galleryDesc: 'Filter by celebration type and select any photograph to inspect details.',
         galleryFilters: {
-          all: 'All Scenes',
-          events: 'Events',
-          restaurant: 'Restaurant',
-          photoshoots: 'Photoshoots'
+          all: 'All Moments',
+          weddings: 'Weddings',
+          private: 'Private Dinners',
+          galas: 'Galas'
         },
-        estTag: 'Interactive Budget Guide',
-        estTitle: 'Production & Event Estimator',
-        estDesc: 'Adjust your universe, tier, guest or crew count, and optional enhancements to preview an estimated range.',
+        estTag: 'Interactive Planning Guide',
+        estTitle: 'Event Budget Estimator',
+        estDesc: 'Configure celebration format, collection tier, guest count, and optional enhancements to preview a preliminary range.',
         estDisclaimerStrong: 'Estimate Notice:',
-        estDisclaimerText: 'All figures shown are preliminary planning estimates only and are subject to change after venue or restaurant walkthroughs, seasonal floral sourcing, custom set fabrication, and final guest or crew confirmation.',
-        estTypeLabel: 'Universe / Format',
-        estPkgLabel: 'Service Tier',
-        estGuestsLabel: 'Guests / Shoot & Dining Size',
+        estDisclaimerText: 'All figures shown are preliminary planning estimates only and are subject to change after consultation, hall availability check, seasonal menu or floral selection, and final guest count confirmation.',
+        estTypeLabel: 'Celebration Type',
+        estPkgLabel: 'Package Tier',
+        estGuestsLabel: 'Estimated Guests',
         estCurrencyLabel: 'Display Currency',
         estAddonsLabel: 'Optional Enhancements',
         addons: [
-          { id: 'floral', label: 'Abundant French Florals & Gold Arch (+650,000 ֏)', amd: 650000 },
-          { id: 'lighting', label: 'Candelabra & Warm Ambient Lighting (+480,000 ֏)', amd: 480000 },
-          { id: 'photoshoot', label: 'Editorial Set Styling & Props (+420,000 ֏)', amd: 420000 },
-          { id: 'restaurant', label: 'Bespoke Tableware & Menu Styling (+360,000 ֏)', amd: 360000 }
+          { id: 'floral', label: 'Enhanced Floral & Arch Styling (+600,000 ֏)', amd: 600000 },
+          { id: 'lighting', label: 'Ambient Lighting & Candelabra Suite (+450,000 ֏)', amd: 450000 },
+          { id: 'photo', label: 'Event Photography Coordination (+350,000 ֏)', amd: 350000 },
+          { id: 'cake', label: 'Dessert & Champagne Reception Table (+280,000 ֏)', amd: 280000 }
         ],
         estSummaryTag: 'Estimated Range',
         estBreakdownPrefix: 'Approximate range for',
-        estGuestsSuffix: 'guests / participants (subject to final scope & quote).',
+        estGuestsSuffix: 'guests (subject to final scope & quote).',
         estApplyBtnLabel: 'Use Estimate in Consultation Request',
-        footerTagline: 'Maximalist French event design, candlelit restaurant styling, and editorial photoshoot direction.',
+        footerTagline: 'Luxury banquet hall and event venue in Yerevan crafted for memorable celebrations.',
         footerSocials: {
           instagram: 'White Times on Instagram',
           telegram: 'Direct inquiry on Telegram',
-          facebook: 'Maison White & Or on Facebook'
+          facebook: 'White Times on Facebook'
         },
-        footerContactHeading: 'Salon & Bookings',
-        footerLocation: '28 Sayat-Nova Ave, Yerevan · @white_times',
+        footerContactHeading: 'Venue & Bookings',
+        footerLocation: '12/3 Gevorg Chaush St, Yerevan',
         footerNoticeHeading: 'Planning Note',
         footerNoticeText: 'All package prices and calculator figures are approximate estimates and may vary after consultation.',
-        footerCopyright: '© 2026 Maison White & Or · Inspired by @white_times. All rights reserved.',
-        celebModalTag: 'Universe Profile',
-        celebModalBookLabel: 'Request This Universe',
-        galleryModalBookLabel: 'Inquire About This Look',
+        footerCopyright: '© 2026 White Times · Yerevan. All rights reserved.',
+        celebModalTag: 'Celebration Profile',
+        celebModalBookLabel: 'Request This Celebration',
+        galleryModalBookLabel: 'Inquire About This Style',
         bookingModalTag: 'Private Consultation',
-        bookingModalTitle: 'Book a Salon Consultation',
+        bookingModalTitle: 'Book a Venue Consultation',
         bookNameLabel: 'Your Name',
-        bookNamePlaceholder: 'Camille Laurent',
+        bookNamePlaceholder: 'Narek Vardanyan',
         bookPhoneLabel: 'Phone or Telegram',
         bookPhonePlaceholder: '+374 91 000 000',
         bookDateLabel: 'Target Month / Date',
         bookDatePlaceholder: 'Autumn 2027',
-        bookEventLabel: 'Universe / Format',
-        bookTierLabel: 'Preferred Tier',
+        bookEventLabel: 'Celebration Type',
+        bookTierLabel: 'Preferred Package',
         bookNotesLabel: 'Notes & Estimate Reference',
-        bookNotesPlaceholder: 'Share guest count, restaurant or photoshoot ideas, or vision...',
+        bookNotesPlaceholder: 'Share guest count, special requests, or vision...',
         bookingSubmitBtn: 'Send Consultation Request',
-        bookingConfirmedMsg: 'Merci. Your consultation request has been prepared for our salon team.'
+        bookingConfirmedMsg: 'Thank you. Your consultation request has been prepared for our team.'
       },
 
       hy: {
-        pageTitle: 'Maison White & Or — Ֆրանսիական Միջոցառումներ, Ռեստորան և Ֆոտոսեսիաներ',
-        brandSub: 'Ֆրանսիական Սրահ · Միջոցառում · Սեղան · Նկարահանում',
+        pageTitle: 'White Times — Հանդիսությունների Սրահ և Միջոցառումներ · Երևան',
+        brandSub: 'Հանդիսությունների Սրահ · Երևան',
+        navFilm: 'Մթնոլորտ',
         navStory: 'Սրահ',
-        navCelebrations: 'Ուղղություններ',
+        navCelebrations: 'Ձևաչափեր',
         navPackages: 'Փաթեթներ',
         navGallery: 'Պատկերասրահ',
         navEstimator: 'Հաշվիչ',
-        headerBookBtn: 'Ամրագրել Հանդիպում',
-        mobileBookBtn: 'Ամրագրել Հանդիպում',
-        heroBadge: 'Ֆրանսիական Մաքսիմալիստական Ոճ · @white_times',
-        heroTitle: 'Ճոխ Ֆրանսիական Ձևավորում, Ռեստորանային Սեղաններ և Ֆոտոսեսիաներ',
-        heroSubtitle: 'Ոսկեզօծ երեկոներից ու մասնավոր ընդունելություններից մինչև մոմերի լույսով ռեստորանային սեղաններ և գեղարվեստական ֆոտոսեսիաներ՝ ստեղծում ենք բարդ, շքեղ և լուսային միջավայրեր։',
-        heroCtaPrimary: 'Ամրագրել Տոնը կամ Նկարահանումը',
-        heroCtaSecondary: 'Դիտել Սլայդշոուն',
-        heroStats: [
-          { num: '3', lbl: 'Հիմնական Ուղղություն' },
-          { num: '180+', lbl: 'Ձևավորված Նախագիծ' },
-          { num: '3', lbl: 'Փաթեթ' }
+        headerBookBtn: 'Անհատական Հանդիպում',
+        mobileBookBtn: 'Անհատական Հանդիպում',
+        heroBadge: 'White Times · Երևան',
+        heroTitle: 'Մոմավառ Նրբագեղություն և Հիշարժան Տոներ',
+        heroSubtitle: 'Փղոսկրյա ծաղկային կոմպոզիցիաներ, բյուրեղապակյա բաժակներ, ջերմ մոմեր և դասական ճարտարապետական հարդարանք՝ Երևանում անմոռանալի ընդունելությունների համար։',
+        heroCtaPrimary: 'Ամրագրել Օրը',
+        heroCtaSecondary: 'Դիտել Տեսանյութը',
+        reelTag: 'White Times-ի Ներսում',
+        reelTitle: 'Սրահի Մթնոլորտը Շարժման Մեջ',
+        reelDesc: 'Տեսեք սրահը հյուրերի ժամանումից առաջ՝ սպիտակ աթոռներ, բյուրեղապակյա սպասք, փղոսկրյա վարդեր և մոմերի ջերմ լույս։',
+        reelVideoBadge: 'White Times · Տեսահոլովակ',
+        reelCardTitle: 'Մոմեր, Բյուրեղապակի և Փղոսկրյա Ծաղիկներ',
+        reelCardSub: 'Ընտրեք տեսարանը՝ սրահի ձևավորման մանրամասները դիտելու համար։',
+        chaptersLabel: 'Տեսարաններ',
+        chapters: [
+          { time: 0, code: '00:00', title: 'Բյուրեղապակի և Սեղանների Դասավորություն', desc: 'Կլոր սեղաններ, սպիտակ աթոռներ և դասական պատերի հարդարանք' },
+          { time: 10, code: '00:10', title: 'Փղոսկրյա Վարդեր և Նուրբ Դետալներ', desc: 'Սպիտակ ծաղիկներ, նուրբ վարդագույն վարդեր և թափանցիկ վարագույրներ' },
+          { time: 20, code: '00:20', title: 'Մոմակալներ և Երեկոյան Լույս', desc: 'Արծաթե մոմակալներ և ջերմ երեկոյան լուսավորություն սրահում' }
         ],
-        storyTag: "L'Art de Recevoir & L'Image",
-        storyTitle: 'Շքեղություն, Երբ Յուրաքանչյուր Դետալ Փայլում Է',
-        storyBody1: 'Փարիզյան սրահների, դղյակների ճաշասրահների և նորաձևության ֆոտոսեսիաների ոգով համադրում ենք ծաղիկները, ոսկեզօծ մանրուքներն ու մոմալույսը՝ տոնական երեկոների, ռեստորանային հատուկ ընթրիքների և նկարահանումների համար։',
-        storyBody2: 'Անկախ նրանից՝ կազմակերպում եք երեկոյան միջոցառում, ձևավորում ռեստորանի սեղան կամ ստեղծում ֆոտոսեսիայի դեկորացիա՝ մտածում ենք ամեն ֆակտուրա։',
-        storyBookBtn: 'Ամրագրել Խորհրդատվություն',
+        instagramCallout: 'Հետևեք մեր նոր ձևավորումներին և տեսանյութերին Instagram-ում՝ @white_times էջում։',
+        instagramBtnLabel: 'Բացել @white_times-ը Instagram-ում',
+        storyTag: 'Ճարտարապետական Նրբություն',
+        storyTitle: 'Ստեղծված՝ Անշտապ և Վեհ Տոների Համար',
+        storyBody1: 'Երևանի Գևորգ Չաուշ փողոցում գտնվող White Times-ը համադրում է դասական պատերը, թափանցիկ վարագույրները և մոմերի ջերմ լույսը՝ բարձրակարգ սպասարկման հետ։',
+        storyBody2: 'Յուրաքանչյուր ընդունելություն կազմակերպվում է ըստ հյուրերի քանակի, սեղանների դասավորության և երեկոյի ռիթմի։',
+        heroStats: [
+          { num: '3', lbl: 'Փաթեթ' },
+          { num: '180+', lbl: 'Միջոցառում' },
+          { num: '5', lbl: 'Ձևաչափ' }
+        ],
+        storyBookBtn: 'Ամրագրել Սրահի Դիտում',
         slideTag: 'Տեսողական Շարք',
-        slideTitle: 'Մաքսիմալիստական Շքեղության Երեք Տեսարան',
-        slideDesc: 'Դիտեք երեք հիմնական ոճերը՝ ոսկեզօծ միջոցառումները, ռեստորանային սեղանները և ֆոտոսեսիաների դեկորացիաները։',
-        slideDotLabels: ['Միջոցառում', 'Ռեստորան', 'Ֆոտոսեսիա'],
-        celebTag: 'Հիմնական Ուղղություններ',
-        celebTitle: 'Միջոցառումներ, Ռեստորանային Ձևավորում և Ֆոտոսեսիաներ',
-        celebDesc: 'Անհատական ձևավորում՝ շքեղ երեկոների, ռեստորանային սեղանների և գեղարվեստական նկարահանումների համար։',
+        slideTitle: 'Երեք Տեսարան White Times-ից',
+        slideDesc: 'Բարձր հստակությամբ լուսանկարներ՝ սեղանների ձևավորումից, ծաղիկներից և մոմավառ մթնոլորտից։',
+        slideDotLabels: ['Սեղաններ', 'Սրահ', 'Երեկո'],
+        celebTag: 'Հիմնական Ձևաչափեր',
+        celebTitle: 'Միջոցառումներ White Times-ում',
+        celebDesc: 'Անհատական դասավորություն, ծաղկային ձևավորում և սպասարկում՝ յուրաքանչյուր կարևոր առիթի համար։',
         celebrations: [
-          { id: 'events', title: 'Միջոցառումներ և Երեկոներ', tag: 'Միջոցառումներ', desc: 'Հարսանիքներ, հոբելյաններ և ոսկեզօծ երեկոյան ընդունելություններ՝ ճոխ ծաղկային ու լուսային ձևավորմամբ։' },
-          { id: 'restaurant', title: 'Ռեստորանային Սեղանների Ձևավորում', tag: 'Ռեստորան', desc: 'Մոմերի լույսով սեղաններ, գինու ու ճաշկերույթի երեկոներ և ռեստորանային յուրահատուկ սերվիրովկա։' },
-          { id: 'photoshoots', title: 'Ֆոտոսեսիաների Դեկորացիաներ', tag: 'Ֆոտոսեսիաներ', desc: 'Գեղարվեստական սեթեր՝ ֆրանսիական վարագույրներով, ռեկվիզիտով, ծաղիկներով և նկարահանման լույսով։' },
-          { id: 'proposals', title: 'Առաջարկություններ', tag: 'Մասնավոր Պահ', desc: 'Ռոմանտիկ և շքեղ ձևավորում՝ առաջարկության կամ առանձնացված երեկոյի համար։' },
-          { id: 'galas', title: 'Գալա և Բրենդային Երեկոներ', tag: 'Պրոդաքշն', desc: 'Միասնական ոճ, հյուրերի հարմարավետ հոսք և բարձրակարգ մթնոլորտ։' }
+          { id: 'weddings', title: 'Հարսանիքներ և Ընդունելություններ', tag: 'Հիմնական', desc: 'Ամբողջական երեկոյան հարսանեկան ընդունելություններ՝ հյուրերի հարմարավետ դասավորությամբ և ծաղկային ձևավորմամբ։' },
+          { id: 'proposals', title: 'Առաջարկություններ և Հոբելյաններ', tag: 'Ջերմ Միջավայր', desc: 'Մոմավառ և առանձնացված միջավայր՝ կարևոր տարեդարձների և առաջարկությունների համար։' },
+          { id: 'birthdays', title: 'Ծննդյան Տոներ և Հոբելյաններ', tag: 'Տոնակատարություն', desc: 'Սեղանների հարմարեցված դասավորություն և ուշադիր սպասարկում՝ ընկերների ու հարազատների հետ։' },
+          { id: 'private', title: 'Ընտանեկան Ընթրիքներ', tag: 'Հանդիպումներ', desc: 'Հանգիստ զրույցի և ջերմ մթնոլորտի համար նախատեսված սեղաններ։' },
+          { id: 'galas', title: 'Գալա և Երեկոյան Միջոցառումներ', tag: 'Միջոցառումներ', desc: 'Միասնական տեսք, լույսի համադրում և հյուրերի սահուն սպասարկում։' }
         ],
         pkgTag: 'Ընտրված Փաթեթներ',
-        pkgTitle: 'Ձևավորման և Պրոդաքշնի Փաթեթներ',
-        pkgSubtitle: 'Նշված սկզբնական գները մոտավոր են և կարող են փոխվել՝ կախված հյուրերի կամ մասնակիցների քանակից, սրահի կամ ռեստորանի չափսից, ռեկվիզիտից և ժամկետներից։',
+        pkgTitle: 'Միջոցառումների Փաթեթներ',
+        pkgSubtitle: 'Նշված սկզբնական գները մոտավոր են և կարող են փոխվել՝ կախված հյուրերի քանակից, սրահի ընտրությունից, ձևավորումից, մենյուից և օրվանից։',
         packages: [
           {
             id: 'essence',
-            name: 'Salon & Shoot Essence',
-            badge: 'Սեղան և Ֆոտոսեսիա',
-            estLabel: 'Մոտավոր՝ սկսած 1,400,000 ֏ (~$3,600)',
-            baseAmd: 1400000,
-            desc: 'Հարմար է ռեստորանային սեղանի ձևավորման, ֆոտոսեսիայի սեթի կամ փոքր երեկոյի համար։',
-            features: ['Կոնցեպտ և ռեկվիզիտի ընտրություն', 'Ծաղկային, մոմային և սեղանի ձևավորում', 'Լույսի համադրում հյուրերի կամ կադրերի համար', 'Տեղում ձևավորում և հավաքում']
+            name: 'Salon Essence',
+            badge: 'Փոքր Հանդիպումներ',
+            estLabel: 'Մոտավոր՝ սկսած 1,500,000 ֏ (~$3,850)',
+            baseAmd: 1500000,
+            desc: 'Հարմար է ավելի փոքր ընտանեկան հանդիպումների, տարեդարձների և ջերմ երեկոների համար։',
+            features: ['Սեղանի և սրահի դասավորություն', 'Ծաղկային և մոմային շեշտադրումներ', 'Համակարգող և սպասարկող անձնակազմ', 'Նախապատրաստում և ամփոփում']
           },
           {
             id: 'signature',
-            name: 'Maison Signature',
+            name: 'White Times Signature',
             badge: 'Առավել Պահանջված',
             featured: true,
-            estLabel: 'Մոտավոր՝ սկսած 3,800,000 ֏ (~$9,750)',
-            baseAmd: 3800000,
-            desc: 'Ամբողջական ֆրանսիական ձևավորում՝ միջոցառումների, ռեստորանային հատուկ երեկոների և ֆոտոսեսիաների համար։',
-            features: ['Տարածքի և մի քանի գոտիների ձևավորում', 'Ճոխ ծաղիկներ, ոսկեգույն շեշտադրումներ և տեքստիլ', 'Ժամանակացույցի համակարգում', 'Անձնակազմի ներկայություն տեղում']
+            estLabel: 'Մոտավոր՝ սկսած 4,200,000 ֏ (~$10,770)',
+            baseAmd: 4200000,
+            desc: 'Մեր հիմնական փաթեթը՝ հարսանիքների, հոբելյանների և ամբողջական երեկոների համար։',
+            features: ['Սրահի և սեղանների ամբողջական ձևավորում', 'Ծաղկային և մոմակալների լուծումներ', 'Երեկոյի ժամանակացույցի համակարգում', 'Ավագ համակարգողի ներկայություն տեղում']
           },
           {
             id: 'vespera-grand',
-            name: 'Grand Château Production',
-            badge: 'Մասշտաբային Ձևավորում',
-            estLabel: 'Մոտավոր՝ սկսած 7,800,000 ֏ (~$20,000)',
-            baseAmd: 7800000,
-            desc: 'Ամբողջական պրոդաքշն՝ մեծ միջոցառումների, բարդ դեկորացիաների և ծավալուն նկարահանումների համար։',
-            features: ['Անհատական կոնստրուկցիաներ և առատ ծաղիկներ', 'Ամբողջական գեղարվեստական ղեկավարում', 'Նկարահանման և լույսի համակարգում', 'Ավագ ձևավորողների թիմ']
+            name: 'Grand Reception',
+            badge: 'Լիարժեք Կազմակերպում',
+            estLabel: 'Մոտավոր՝ սկսած 8,500,000 ֏ (~$21,795)',
+            baseAmd: 8500000,
+            desc: 'Ընդլայնված ձևաչափ՝ մեծ թվով հյուրերի, հատուկ դեկորի և մի քանի գոտիների համար։',
+            features: ['Անհատական ձևավորման լուծումներ', 'Առատ ծաղկային և լուսային ձևավորում', 'Գործընկերների և ժամանակացույցի կառավարում', 'Ավագ թիմի ներկայություն']
           }
         ],
         pkgCta: 'Ընտրել Փաթեթը',
-        galleryTag: 'Արխիվ · @white_times',
-        galleryTitle: 'Միջոցառումների, Ռեստորանի և Ֆոտոսեսիաների Կադրեր',
-        galleryDesc: 'Ընտրեք բաժինը՝ միջոցառումներ, ռեստորան կամ ֆոտոսեսիաներ, և սեղմեք լուսանկարի վրա։',
+        galleryTag: 'Արխիվ',
+        galleryTitle: 'Միջոցառումների Պատկերասրահ',
+        galleryDesc: 'Ընտրեք միջոցառման տեսակը և սեղմեք լուսանկարի վրա՝ մանրամասները տեսնելու համար։',
         galleryFilters: {
           all: 'Բոլորը',
-          events: 'Միջոցառումներ',
-          restaurant: 'Ռեստորան',
-          photoshoots: 'Ֆոտոսեսիաներ'
+          weddings: 'Հարսանիքներ',
+          private: 'Ընտանեկան',
+          galas: 'Գալա'
         },
-        estTag: 'Բյուջեի Նախնական Հաշվիչ',
-        estTitle: 'Միջոցառման և Նկարահանման Հաշվիչ',
-        estDesc: 'Ընտրեք ուղղությունը, փաթեթը, հյուրերի կամ մասնակիցների քանակը և հավելյալ տարբերակները՝ նախնական միջակայքը տեսնելու համար։',
+        estTag: 'Նախնական Հաշվիչ',
+        estTitle: 'Միջոցառման Բյուջեի Հաշվիչ',
+        estDesc: 'Ընտրեք միջոցառման տեսակը, փաթեթը, հյուրերի քանակը և հավելյալ տարբերակները՝ մոտավոր միջակայքը տեսնելու համար։',
         estDisclaimerStrong: 'Ուշադրություն.',
-        estDisclaimerText: 'Ներկայացված բոլոր թվերը նախնական կողմնորոշիչ հաշվարկներ են և կարող են փոխվել՝ կախված սրահի կամ ռեստորանի զննումից, ծաղիկների ընտրությունից, դեկորացիաներից և վերջնական տվյալներից։',
-        estTypeLabel: 'Ուղղություն / Ձևաչափ',
-        estPkgLabel: 'Ծառայության Փաթեթ',
-        estGuestsLabel: 'Հյուրերի / Մասնակիցների Քանակ',
+        estDisclaimerText: 'Ներկայացված բոլոր թվերը նախնական կողմնորոշիչ հաշվարկներ են և կարող են փոխվել՝ կախված խորհրդատվությունից, սրահի ազատ օրերից, մենյուի կամ ծաղիկների ընտրությունից և հյուրերի վերջնական քանակից։',
+        estTypeLabel: 'Միջոցառման Տեսակ',
+        estPkgLabel: 'Փաթեթ',
+        estGuestsLabel: 'Հյուրերի Մոտավոր Քանակ',
         estCurrencyLabel: 'Արժույթ',
-        estAddonsLabel: 'Հավելյալ Ձևավորում և Ծառայություններ',
+        estAddonsLabel: 'Հավելյալ Ծառայություններ',
         addons: [
-          { id: 'floral', label: 'Առատ ֆրանսիական ծաղիկներ և ոսկե կամար (+650,000 ֏)', amd: 650000 },
-          { id: 'lighting', label: 'Մոմակալներ և ջերմ լուսավորություն (+480,000 ֏)', amd: 480000 },
-          { id: 'photoshoot', label: 'Ֆոտոսեսիայի ռեկվիզիտ և սեթի ձևավորում (+420,000 ֏)', amd: 420000 },
-          { id: 'restaurant', label: 'Սպասքի և մենյուի ոճային ձևավորում (+360,000 ֏)', amd: 360000 }
+          { id: 'floral', label: 'Լրացուցիչ ծաղկային ձևավորում և կամար (+600,000 ֏)', amd: 600000 },
+          { id: 'lighting', label: 'Լրացուցիչ լուսավորություն և մոմակալներ (+450,000 ֏)', amd: 450000 },
+          { id: 'photo', label: 'Լուսանկարահանման համակարգում (+350,000 ֏)', amd: 350000 },
+          { id: 'cake', label: 'Քաղցրեղենի և ընդունելության սեղան (+280,000 ֏)', amd: 280000 }
         ],
-        estSummaryTag: 'Նախնական Միջակայք',
+        estSummaryTag: 'Մոտավոր Միջակայք',
         estBreakdownPrefix: 'Մոտավոր արժեքի միջակայք՝',
-        estGuestsSuffix: 'հյուրի / մասնակցի համար (ճշգրտվում է քննարկումից հետո)։',
+        estGuestsSuffix: 'հյուրի համար (ճշգրտվում է քննարկումից հետո)։',
         estApplyBtnLabel: 'Կցել Հաշվարկը Հայտին',
-        footerTagline: 'Ֆրանսիական մաքսիմալիստական ձևավորում միջոցառումների, ռեստորանների և ֆոտոսեսիաների համար։',
+        footerTagline: 'Հանդիսությունների սրահ Երևանում՝ հիշարժան միջոցառումների համար։',
         footerSocials: {
           instagram: 'White Times-ը Instagram-ում',
           telegram: 'Կապ Telegram-ով',
-          facebook: 'Maison White & Or-ը Facebook-ում'
+          facebook: 'White Times-ը Facebook-ում'
         },
         footerContactHeading: 'Սրահ և Ամրագրումներ',
-        footerLocation: 'Սայաթ-Նովայի պող․ 28, Երևան · @white_times',
+        footerLocation: 'Գևորգ Չաուշի փող․ 12/3, Երևան',
         footerNoticeHeading: 'Ծանուցում',
         footerNoticeText: 'Փաթեթների գները և հաշվիչի արդյունքները նախնական են և կարող են փոխվել խորհրդատվությունից հետո։',
-        footerCopyright: '© 2026 Maison White & Or · @white_times ոճով։ Բոլոր իրավունքները պաշտպանված են։',
-        celebModalTag: 'Ուղղության Նկարագրություն',
-        celebModalBookLabel: 'Պատվիրել Այս Ուղղությունը',
-        galleryModalBookLabel: 'Հարցում Այս Կերպարի Վերաբերյալ',
+        footerCopyright: '© 2026 White Times · Երևան։ Բոլոր իրավունքները պաշտպանված են։',
+        celebModalTag: 'Ձևաչափի Նկարագրություն',
+        celebModalBookLabel: 'Պատվիրել Այս Ձևաչափը',
+        galleryModalBookLabel: 'Հարցում Այս Ոճի Վերաբերյալ',
         bookingModalTag: 'Անհատական Խորհրդատվություն',
         bookingModalTitle: 'Ամրագրել Հանդիպում Սրահում',
         bookNameLabel: 'Ձեր Անուն Ազգանունը',
-        bookNamePlaceholder: 'Անի Հակոբյան',
+        bookNamePlaceholder: 'Նարեկ Վարդանյան',
         bookPhoneLabel: 'Հեռախոս կամ Telegram',
         bookPhonePlaceholder: '+374 91 000 000',
         bookDateLabel: 'Նախատեսվող Ամիս / Ամսաթիվ',
         bookDatePlaceholder: 'Աշուն 2027',
-        bookEventLabel: 'Ուղղություն / Ձևաչափ',
+        bookEventLabel: 'Միջոցառման Տեսակ',
         bookTierLabel: 'Նախընտրելի Փաթեթ',
         bookNotesLabel: 'Նշումներ և Հաշվարկի Տվյալներ',
-        bookNotesPlaceholder: 'Նշեք հյուրերի քանակը, ռեստորանի կամ ֆոտոսեսիայի գաղափարները...',
+        bookNotesPlaceholder: 'Նշեք հյուրերի քանակը, ցանկությունները կամ գաղափարները...',
         bookingSubmitBtn: 'Ուղարկել Հայտը',
-        bookingConfirmedMsg: 'Շնորհակալություն։ Ձեր հայտը պատրաստված է մեր սրահի թիմի համար։'
+        bookingConfirmedMsg: 'Շնորհակալություն։ Ձեր հայտը պատրաստված է մեր թիմի համար։'
       },
 
       ru: {
-        pageTitle: 'Maison White & Or — Французские События, Рестораны и Съёмки',
-        brandSub: 'Французский Салон · События · Стол · Съёмки',
-        navStory: 'Салон',
-        navCelebrations: 'Направления',
-        navPackages: 'Пакеты',
+        pageTitle: 'White Times — Банкетный Зал Премиум-Класса · Ереван',
+        brandSub: 'Банкетный Зал · Ереван',
+        navFilm: 'Атмосфера',
+        navStory: 'О Зале',
+        navCelebrations: 'События',
+        navPackages: 'Коллекции',
         navGallery: 'Галерея',
         navEstimator: 'Калькулятор',
-        headerBookBtn: 'Записаться на Встречу',
-        mobileBookBtn: 'Записаться на Встречу',
-        heroBadge: 'Французский Максимализм · @white_times',
-        heroTitle: 'Пышная Французская Сценография, Ужины и Съёмки',
-        heroSubtitle: 'От золотых банкетов и камерных приёмов до ресторанных столов при свечах и fashion-фотосессий — создаём выразительные пространства в духе французского салона.',
-        heroCtaPrimary: 'Забронировать Проект',
-        heroCtaSecondary: 'Смотреть Слайд-шоу',
+        headerBookBtn: 'Частная Консультация',
+        mobileBookBtn: 'Частная Консультация',
+        heroBadge: 'White Times · Ереван',
+        heroTitle: 'Элегантность Свечей и Вневременные Торжества',
+        heroSubtitle: 'Флористика в оттенке слоновой кости, хрустальные бокалы, высокие свечи и классическая архитектура зала для незабываемых приёмов в Ереване.',
+        heroCtaPrimary: 'Забронировать Дату',
+        heroCtaSecondary: 'Смотреть Фильм',
+        reelTag: 'Внутри White Times',
+        reelTitle: 'Атмосфера Зала в Движении',
+        reelDesc: 'Взгляните на подготовку зала до прихода гостей: белые стулья, хрусталь, розы айвори и тёплое мерцание свечей.',
+        reelVideoBadge: 'White Times · Видеообзор',
+        reelCardTitle: 'Свечи, Хрусталь и Флористика Айвори',
+        reelCardSub: 'Выберите сцену из обзора зала или смотрите видео целиком.',
+        chaptersLabel: 'Сцены Обзора',
+        chapters: [
+          { time: 0, code: '00:00', title: 'Хрусталь и Архитектура Столов', desc: 'Круглые столы, белые стулья и классические молдинги стен' },
+          { time: 10, code: '00:10', title: 'Розы Айвори и Ботанические Детали', desc: 'Крупный план белых цветов, пудровых роз и воздушного текстиля' },
+          { time: 20, code: '00:20', title: 'Высокие Свечи и Вечерний Свет', desc: 'Серебряные канделябры и мягкое тёплое освещение зала' }
+        ],
+        instagramCallout: 'Смотрите новые оформления и видео с мероприятий в Instagram — @white_times.',
+        instagramBtnLabel: 'Открыть @white_times в Instagram',
+        storyTag: 'Архитектурная Эстетика',
+        storyTitle: 'Создано для Неспешных Торжеств',
+        storyBody1: 'На улице Геворга Чауша в Ереване White Times объединяет классические стены, лёгкие драпировки и живой свет свечей с безупречным банкетным сервисом.',
+        storyBody2: 'Каждый приём выстраивается вокруг числа гостей, геометрии зала, флористики и ритма ужина.',
         heroStats: [
-          { num: '3', lbl: 'Направления' },
-          { num: '180+', lbl: 'Проектов и Сцен' },
-          { num: '3', lbl: 'Уровня Работы' }
+          { num: '3', lbl: 'Коллекции' },
+          { num: '180+', lbl: 'Событий' },
+          { num: '5', lbl: 'Форматов' }
         ],
-        storyTag: "L'Art de Recevoir & L'Image",
-        storyTitle: 'Роскошь, Когда Каждая Деталь Играет Роль',
-        storyBody1: 'Вдохновляясь парижскими салонами, залами шато и съёмочными площадками, мы соединяем пышную флористику, золотые детали и тёплый свет свечей для праздников, ресторанных ужинов и съёмок.',
-        storyBody2: 'Будь то вечерний приём, сервировка ресторанного стола или декорация для фотосессии — продумываем каждую фактуру и кадр.',
-        storyBookBtn: 'Записаться на Консультацию',
-        slideTag: 'Визуальное Ревю',
-        slideTitle: 'Три Акта Максимализма',
-        slideDesc: 'Переключайтесь между сценами — золотые банкеты, ресторанные столы и сеты для фотосъёмок.',
-        slideDotLabels: ['Событие', 'Ресторан', 'Фотосессия'],
-        celebTag: 'Ключевые Направления',
-        celebTitle: 'События, Ресторанная Эстетика и Фотосессии',
-        celebDesc: 'Индивидуальная сценография для торжеств, ресторанных вечеров и арт-съёмок.',
+        storyBookBtn: 'Записаться на Осмотр Зала',
+        slideTag: 'Визуальный Обзор',
+        slideTitle: 'Три Образа White Times',
+        slideDesc: 'Чёткие кадры высокого разрешения: сервировка столов, цветочные композиции и вечерний свет.',
+        slideDotLabels: ['Столы', 'Зал', 'Вечер'],
+        celebTag: 'Форматы Событий',
+        celebTitle: 'События в White Times',
+        celebDesc: 'Продуманная рассадка, флористика и координация для каждого важного повода.',
         celebrations: [
-          { id: 'events', title: 'События и Вечера', tag: 'События', desc: 'Свадьбы, юбилеи и пышные вечерние приёмы с богатой флористикой и светом свечей.' },
-          { id: 'restaurant', title: 'Ресторанные Столы и Ужины', tag: 'Ресторан', desc: 'Сервировка при свечах, гастрономические вечера, винные ужины и оформление зала.' },
-          { id: 'photoshoots', title: 'Декорации для Фотосессий', tag: 'Фотосессии', desc: 'Сеты для съёмок с французскими драпировками, реквизитом, цветами и постановкой света.' },
-          { id: 'proposals', title: 'Предложения Руки и Сердца', tag: 'Камерно', desc: 'Романтичная и эффектная обстановка для особенного признания.' },
-          { id: 'galas', title: 'Гала-Вечера и Запуски', tag: 'Продакшн', desc: 'Цельный визуальный образ, комфорт гостей и продуманный ритм вечера.' }
+          { id: 'weddings', title: 'Свадьбы и Приёмы', tag: 'Основной', desc: 'Вечерние свадебные торжества с продуманной рассадкой гостей, флористикой и координацией.' },
+          { id: 'proposals', title: 'Предложения и Юбилеи', tag: 'Камерно', desc: 'Уютная обстановка при свечах для памятных дат и предложений.' },
+          { id: 'birthdays', title: 'Дни Рождения и Юбилеи', tag: 'Праздник', desc: 'Индивидуальная рассадка, выверенный ритм ужина и внимательный персонал.' },
+          { id: 'private', title: 'Семейные Ужины', tag: 'Встречи', desc: 'Спокойная атмосфера и комфортная сервировка для близкого круга.' },
+          { id: 'galas', title: 'Гала и Вечерние Приёмы', tag: 'События', desc: 'Цельный визуальный образ, световые акценты и слаженная работа команды.' }
         ],
-        pkgTag: 'Форматы Работы',
-        pkgTitle: 'Пакеты Оформления и Продакшна',
-        pkgSubtitle: 'Стартовые суммы являются ориентировочными оценками и могут изменяться в зависимости от числа гостей или участников, масштаба площадки, реквизита и сроков.',
+        pkgTag: 'Избранные Коллекции',
+        pkgTitle: 'Пакеты Событий',
+        pkgSubtitle: 'Стартовые суммы являются ориентировочными оценками и могут изменяться в зависимости от числа гостей, выбора зала, декора, меню и даты.',
         packages: [
           {
             id: 'essence',
-            name: 'Salon & Shoot Essence',
-            badge: 'Стол и Съёмка',
-            estLabel: 'Ориентировочно от 1,400,000 ֏ (~$3,600)',
-            baseAmd: 1400000,
-            desc: 'Подходит для оформления ресторанного стола, декораций фотосессии или камерной встречи.',
-            features: ['Концепция и подбор реквизита', 'Флористика, свечи и сервировка', 'Работа со светом под гостей или камеру', 'Монтаж и демонтаж на площадке']
+            name: 'Salon Essence',
+            badge: 'Камерные Встречи',
+            estLabel: 'Ориентировочно от 1,500,000 ֏ (~$3,850)',
+            baseAmd: 1500000,
+            desc: 'Подходит для небольших семейных встреч, юбилеев и уютных вечеров.',
+            features: ['Сервировка стола и подготовка зала', 'Цветочные и свечные акценты', 'Координатор и команда обслуживания', 'Подготовка и завершение вечера']
           },
           {
             id: 'signature',
-            name: 'Maison Signature',
+            name: 'White Times Signature',
             badge: 'Популярный Выбор',
             featured: true,
-            estLabel: 'Ориентировочно от 3,800,000 ֏ (~$9,750)',
-            baseAmd: 3800000,
-            desc: 'Комплексное оформление в стиле французского салона для событий, ресторанных вечеров и съёмок.',
-            features: ['Сценография и оформление нескольких зон', 'Пышные цветы, золото и текстиль', 'Координация тайминга и подрядчиков', 'Сопровождение на площадке']
+            estLabel: 'Ориентировочно от 4,200,000 ֏ (~$10,770)',
+            baseAmd: 4200000,
+            desc: 'Основная коллекция для свадеб, юбилеев и полноценных вечерних торжеств.',
+            features: ['Оформление зала и праздничных столов', 'Флористика и канделябры со свечами', 'Координация меню и тайминга', 'Старший координатор на площадке']
           },
           {
             id: 'vespera-grand',
-            name: 'Grand Château Production',
-            badge: 'Полный Продакшн',
-            estLabel: 'Ориентировочно от 7,800,000 ֏ (~$20,000)',
-            baseAmd: 7800000,
-            desc: 'Масштабная постановка для крупных событий, сложных декораций и съёмочных дней.',
-            features: ['Индивидуальные конструкции и обилие цветов', 'Художественное и техническое руководство', 'Координация света и съёмочного процесса', 'Старшая команда декораторов']
+            name: 'Grand Reception',
+            badge: 'Полный Формат',
+            estLabel: 'Ориентировочно от 8,500,000 ֏ (~$21,795)',
+            baseAmd: 8500000,
+            desc: 'Расширенный формат для большого числа гостей, индивидуального декора и нескольких зон.',
+            features: ['Индивидуальные декоративные зоны', 'Расширенная флористика и свет', 'Координация подрядчиков и графика', 'Старшая команда на площадке']
           }
         ],
-        pkgCta: 'Выбрать Пакет',
-        galleryTag: 'Архив · @white_times',
-        galleryTitle: 'Сцены Событий, Ресторана и Съёмок',
-        galleryDesc: 'Выберите категорию — события, ресторан или фотосессии — и нажмите на кадр.',
+        pkgCta: 'Выбрать Коллекцию',
+        galleryTag: 'Архив',
+        galleryTitle: 'Галерея Событий',
+        galleryDesc: 'Выберите формат события и нажмите на фотографию для просмотра.',
         galleryFilters: {
           all: 'Все',
-          events: 'События',
-          restaurant: 'Ресторан',
-          photoshoots: 'Фотосессии'
+          weddings: 'Свадьбы',
+          private: 'Семейные',
+          galas: 'Гала'
         },
         estTag: 'Предварительный Расчёт',
-        estTitle: 'Калькулятор Событий и Съёмок',
-        estDesc: 'Выберите направление, пакет, число гостей или участников и дополнительные опции для примерного расчёта.',
+        estTitle: 'Калькулятор Бюджета События',
+        estDesc: 'Выберите формат события, коллекцию, число гостей и дополнительные опции для примерного расчёта.',
         estDisclaimerStrong: 'Примечание:',
-        estDisclaimerText: 'Все указанные суммы являются предварительными ориентирами и могут меняться после осмотра площадки или ресторана, подбора флористики, декораций и уточнения деталей.',
-        estTypeLabel: 'Направление / Формат',
-        estPkgLabel: 'Пакет Услуг',
-        estGuestsLabel: 'Гости / Участники Съёмки',
+        estDisclaimerText: 'Все указанные суммы являются предварительными ориентирами и могут меняться после консультации, проверки свободных дат, выбора меню или флористики и уточнения числа гостей.',
+        estTypeLabel: 'Формат События',
+        estPkgLabel: 'Коллекция',
+        estGuestsLabel: 'Примерное Число Гостей',
         estCurrencyLabel: 'Валюта',
         estAddonsLabel: 'Дополнительные Опции',
         addons: [
-          { id: 'floral', label: 'Пышная французская флористика и золотая арка (+650,000 ֏)', amd: 650000 },
-          { id: 'lighting', label: 'Канделябры и тёплый вечерний свет (+480,000 ֏)', amd: 480000 },
-          { id: 'photoshoot', label: 'Реквизит и сет для фотосессии (+420,000 ֏)', amd: 420000 },
-          { id: 'restaurant', label: 'Сервировка и оформление меню ресторана (+360,000 ֏)', amd: 360000 }
+          { id: 'floral', label: 'Расширенная флористика и арка (+600,000 ֏)', amd: 600000 },
+          { id: 'lighting', label: 'Дополнительный свет и канделябры (+450,000 ֏)', amd: 450000 },
+          { id: 'photo', label: 'Координация фотосъёмки (+350,000 ֏)', amd: 350000 },
+          { id: 'cake', label: 'Десертный и приветственный стол (+280,000 ֏)', amd: 280000 }
         ],
         estSummaryTag: 'Примерный Диапазон',
         estBreakdownPrefix: 'Ориентировочный диапазон на',
-        estGuestsSuffix: 'гостей / участников (уточняется после обсуждения).',
+        estGuestsSuffix: 'гостей (уточняется после обсуждения).',
         estApplyBtnLabel: 'Перенести Расчёт в Заявку',
-        footerTagline: 'Французский максимализм для событий, ресторанов и фотосессий.',
+        footerTagline: 'Банкетный зал премиум-класса в Ереване для памятных торжеств.',
         footerSocials: {
           instagram: 'White Times в Instagram',
           telegram: 'Написать в Telegram',
-          facebook: 'Maison White & Or в Facebook'
+          facebook: 'White Times в Facebook'
         },
-        footerContactHeading: 'Салон и Бронирование',
-        footerLocation: 'пр. Саят-Новы, 28, Ереван · @white_times',
+        footerContactHeading: 'Зал и Бронирование',
+        footerLocation: 'ул. Геворга Чауша, 12/3, Ереван',
         footerNoticeHeading: 'Важная Информация',
-        footerNoticeText: 'Цены пакетов и расчёты калькулятора являются ориентировочными и могут меняться после консультации.',
-        footerCopyright: '© 2026 Maison White & Or · В стиле @white_times. Все права защищены.',
-        celebModalTag: 'Описание Направления',
-        celebModalBookLabel: 'Запросить Это Направление',
-        galleryModalBookLabel: 'Уточнить Подобный Образ',
+        footerNoticeText: 'Цены коллекций и расчёты калькулятора являются ориентировочными и могут меняться после консультации.',
+        footerCopyright: '© 2026 White Times · Ереван. Все права защищены.',
+        celebModalTag: 'Описание Формата',
+        celebModalBookLabel: 'Запросить Этот Формат',
+        galleryModalBookLabel: 'Уточнить Подобный Стиль',
         bookingModalTag: 'Персональная Консультация',
-        bookingModalTitle: 'Записаться на Встречу в Салон',
+        bookingModalTitle: 'Записаться на Встречу в Зал',
         bookNameLabel: 'Ваше Имя',
-        bookNamePlaceholder: 'Ани Акопян',
+        bookNamePlaceholder: 'Нарек Варданян',
         bookPhoneLabel: 'Телефон или Telegram',
         bookPhonePlaceholder: '+374 91 000 000',
         bookDateLabel: 'Желаемый Месяц / Дата',
         bookDatePlaceholder: 'Осень 2027',
-        bookEventLabel: 'Направление / Формат',
-        bookTierLabel: 'Предпочтительный Пакет',
+        bookEventLabel: 'Формат События',
+        bookTierLabel: 'Предпочтительная Коллекция',
         bookNotesLabel: 'Комментарий и Расчёт',
-        bookNotesPlaceholder: 'Укажите число гостей, идеи для ресторана или фотосессии...',
+        bookNotesPlaceholder: 'Укажите число гостей, пожелания или идеи...',
         bookingSubmitBtn: 'Отправить Заявку',
-        bookingConfirmedMsg: 'Спасибо. Ваша заявка подготовлена для команды салона.'
+        bookingConfirmedMsg: 'Спасибо. Ваша заявка подготовлена для нашей команды.'
       }
     };
 
@@ -2158,8 +2234,8 @@ footer {
     let currentLang = 'en';
     let currentSlideIndex = 0;
     let currentGalleryFilter = 'all';
-    let activeCelebId = 'events';
-    let activeGalleryCategory = 'events';
+    let activeCelebId = 'weddings';
+    let activeGalleryCategory = 'weddings';
 
     function formatCurrency(amdAmount, currency) {
       if (currency === 'USD') {
@@ -2169,35 +2245,37 @@ footer {
       return Math.round(amdAmount).toLocaleString('en-US') + ' ֏';
     }
 
-    function drawFallbackCanvas() {
-      const canvas = document.getElementById('introFallbackCanvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
-      const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
-      grad.addColorStop(0, '#231612');
-      grad.addColorStop(0.55, '#5A1629');
-      grad.addColorStop(1, '#B88B2E');
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-    }
+    function renderVideoChapters(t) {
+      const wrap = document.getElementById('videoChapters');
+      if (!wrap) return;
+      wrap.innerHTML = t.chapters
+        .map(
+          (ch, idx) => `
+          <button type="button" data-seek-time="${ch.time}" class="chapter-btn ${idx === 0 ? 'active' : ''}">
+            <div style="min-width:0;">
+              <span style="display:block;font-size:0.68rem;font-weight:600;letter-spacing:0.12em;color:var(--gold);">${ch.code}</span>
+              <span class="font-display" style="display:block;margin-top:0.15rem;font-size:1.2rem;font-weight:600;color:var(--ivory);line-height:1.2;">${ch.title}</span>
+              <span style="display:block;margin-top:0.2rem;font-size:0.76rem;font-weight:300;color:var(--muted);line-height:1.4;">${ch.desc}</span>
+            </div>
+            <span style="color:var(--gold-light);font-size:0.95rem;flex-shrink:0;">▶</span>
+          </button>
+        `
+        )
+        .join('');
 
-    function setupVideoFallback() {
-      const video = document.getElementById('introVideo');
-      const canvas = document.getElementById('introFallbackCanvas');
-
-      function showCanvasFallback() {
-        drawFallbackCanvas();
-        video.classList.add('hidden');
-        canvas.classList.remove('hidden');
-      }
-
-      video.addEventListener('error', showCanvasFallback);
-
-      const playPromise = video.play();
-      if (playPromise && typeof playPromise.catch === 'function') {
-        playPromise.catch(() => {});
-      }
+      const reelVideo = document.getElementById('featureReelVideo');
+      wrap.querySelectorAll('[data-seek-time]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          wrap.querySelectorAll('.chapter-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const sec = Number(btn.getAttribute('data-seek-time')) || 0;
+          if (reelVideo) {
+            reelVideo.currentTime = sec;
+            const p = reelVideo.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+        });
+      });
     }
 
     function renderHeroStats(t) {
@@ -2240,10 +2318,6 @@ footer {
       const item = SLIDESHOW_PHOTOS[idx];
 
       const imgEl = document.getElementById('slideImage');
-      imgEl.onerror = () => {
-        imgEl.onerror = null;
-        imgEl.src = item.fallback;
-      };
       imgEl.src = item.url;
       imgEl.alt = item.titles[currentLang] || item.titles.en;
 
@@ -2276,13 +2350,13 @@ footer {
       grid.innerHTML = t.celebrations
         .map(
           (c) => `
-          <button type="button" data-celeb-id="${c.id}" class="luxury-card celeb-card">
+          <button type="button" data-celeb-id="${c.id}" class="lux-card celeb-card">
             <div>
-              <span class="section-tag" style="font-size:0.68rem;">${c.tag}</span>
-              <h3 class="font-display" style="margin:0.35rem 0 0;font-size:1.38rem;font-weight:700;color:var(--espresso);line-height:1.18;overflow-wrap:break-word;">${c.title}</h3>
-              <p style="margin:0.55rem 0 0;font-size:0.8rem;line-height:1.56;color:var(--umber);overflow-wrap:break-word;">${c.desc}</p>
+              <span class="section-tag" style="font-size:0.65rem;">${c.tag}</span>
+              <h3 class="font-display" style="margin:0.4rem 0 0;font-size:1.4rem;font-weight:600;color:var(--ivory);line-height:1.18;overflow-wrap:break-word;">${c.title}</h3>
+              <p style="margin:0.55rem 0 0;font-size:0.81rem;font-weight:300;line-height:1.58;color:var(--muted);overflow-wrap:break-word;">${c.desc}</p>
             </div>
-            <span style="font-size:0.78rem;font-weight:700;color:var(--velvet-wine);">✦ →</span>
+            <span style="font-size:0.8rem;font-weight:500;color:var(--gold-light);">→</span>
           </button>
         `
         )
@@ -2300,17 +2374,17 @@ footer {
       grid.innerHTML = t.packages
         .map(
           (p) => `
-          <article class="luxury-card pkg-card ${p.featured ? 'featured' : ''}">
+          <article class="lux-card pkg-card ${p.featured ? 'featured' : ''}">
             <div style="min-width:0;">
-              <span class="eyebrow-pill" style="font-size:0.65rem;">${p.badge}</span>
-              <h3 class="font-display" style="margin:0.65rem 0 0;font-size:1.7rem;font-weight:700;color:var(--espresso);line-height:1.15;">${p.name}</h3>
-              <p style="margin:0.4rem 0 0;font-size:0.85rem;font-weight:700;color:var(--velvet-wine);line-height:1.4;overflow-wrap:break-word;">${p.estLabel}</p>
-              <p style="margin:0.65rem 0 0;font-size:0.8125rem;line-height:1.6;color:var(--umber);overflow-wrap:break-word;">${p.desc}</p>
+              <span class="lux-eyebrow" style="font-size:0.62rem;padding:0.28rem 0.75rem;">${p.badge}</span>
+              <h3 class="font-display" style="margin:0.75rem 0 0;font-size:1.75rem;font-weight:600;color:var(--ivory);line-height:1.15;">${p.name}</h3>
+              <p style="margin:0.4rem 0 0;font-size:0.86rem;font-weight:500;color:var(--gold-light);line-height:1.4;overflow-wrap:break-word;">${p.estLabel}</p>
+              <p style="margin:0.65rem 0 0;font-size:0.83rem;font-weight:300;line-height:1.6;color:var(--muted);overflow-wrap:break-word;">${p.desc}</p>
               <ul class="pkg-feature-list">
-                ${p.features.map((f) => `<li>✦ ${f}</li>`).join('')}
+                ${p.features.map((f) => `<li><span style="color:var(--gold);">◆</span> ${f}</li>`).join('')}
               </ul>
             </div>
-            <button type="button" data-select-pkg="${p.id}" class="${p.featured ? 'btn-primary' : 'btn-secondary'}" style="width:100%;">
+            <button type="button" data-select-pkg="${p.id}" class="${p.featured ? 'btn-gold' : 'btn-outline-gold'}" style="width:100%;">
               ${t.pkgCta}
             </button>
           </article>
@@ -2363,15 +2437,14 @@ footer {
         .map((item, idx) => {
           const title = item.titles[currentLang] || item.titles.en;
           const catLabel = t.galleryFilters[item.category] || item.category;
-          const fallbackSrc = item.fallback || 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80';
           return `
-          <button type="button" data-gallery-idx="${idx}" class="luxury-card gallery-tile">
+          <button type="button" data-gallery-idx="${idx}" class="lux-card gallery-tile">
             <div class="gallery-thumb">
-              <img src="${item.url}" onerror="this.onerror=null;this.src='${fallbackSrc}'" alt="${title}" loading="lazy" />
+              <img src="${item.url}" alt="${title}" loading="lazy" />
             </div>
-            <div style="padding:0.9rem 0.65rem 0.65rem;min-width:0;width:100%;">
-              <span class="section-tag" style="font-size:0.65rem;">${catLabel}</span>
-              <h3 class="font-display" style="margin:0.25rem 0 0;font-size:1.3rem;font-weight:700;color:var(--espresso);line-height:1.2;overflow-wrap:break-word;">${title}</h3>
+            <div style="padding:1rem 1.15rem 1.15rem;min-width:0;width:100%;">
+              <span class="section-tag" style="font-size:0.62rem;">${catLabel}</span>
+              <h3 class="font-display" style="margin:0.25rem 0 0;font-size:1.32rem;font-weight:600;color:var(--ivory);line-height:1.2;overflow-wrap:break-word;">${title}</h3>
             </div>
           </button>
         `;
@@ -2436,8 +2509,8 @@ footer {
       const t = TRANSLATIONS[currentLang];
       const tierId = document.getElementById('estPackageTier').value || 'signature';
       const tierObj = t.packages.find((p) => p.id === tierId) || t.packages[1];
-      const guestsRaw = Number(document.getElementById('estGuests').value) || 40;
-      const guests = Math.max(4, Math.min(600, guestsRaw));
+      const guestsRaw = Number(document.getElementById('estGuests').value) || 80;
+      const guests = Math.max(10, Math.min(600, guestsRaw));
       const currency = document.getElementById('estCurrency').value || 'AMD';
 
       const perGuestAmd = 12000;
@@ -2473,15 +2546,10 @@ footer {
 
     function openGalleryModal(item) {
       const t = TRANSLATIONS[currentLang];
-      activeGalleryCategory = item.category || 'events';
+      activeGalleryCategory = item.category || 'weddings';
       document.getElementById('galleryModalCategory').textContent = t.galleryFilters[item.category] || item.category;
       document.getElementById('galleryModalTitle').textContent = item.titles[currentLang] || item.titles.en;
       const modalImg = document.getElementById('galleryModalImg');
-      const fallbackSrc = item.fallback || 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80';
-      modalImg.onerror = () => {
-        modalImg.onerror = null;
-        modalImg.src = fallbackSrc;
-      };
       modalImg.src = item.url;
       modalImg.alt = item.titles[currentLang] || item.titles.en;
       document.getElementById('galleryModalCaption').textContent = item.captions[currentLang] || item.captions.en;
@@ -2513,7 +2581,7 @@ footer {
       if (opts.eventId) {
         document.getElementById('bookEventType').value = opts.eventId;
       } else {
-        document.getElementById('bookEventType').value = document.getElementById('estEventType').value || 'events';
+        document.getElementById('bookEventType').value = document.getElementById('estEventType').value || 'weddings';
       }
 
       if (opts.tierId) {
@@ -2540,12 +2608,14 @@ footer {
       document.getElementById('pageTitle').textContent = t.pageTitle;
       document.getElementById('brandSub').textContent = t.brandSub;
 
+      document.getElementById('navFilm').textContent = t.navFilm;
       document.getElementById('navStory').textContent = t.navStory;
       document.getElementById('navCelebrations').textContent = t.navCelebrations;
       document.getElementById('navPackages').textContent = t.navPackages;
       document.getElementById('navGallery').textContent = t.navGallery;
       document.getElementById('navEstimator').textContent = t.navEstimator;
 
+      document.getElementById('mNavFilm').textContent = t.navFilm;
       document.getElementById('mNavStory').textContent = t.navStory;
       document.getElementById('mNavCelebrations').textContent = t.navCelebrations;
       document.getElementById('mNavPackages').textContent = t.navPackages;
@@ -2555,18 +2625,28 @@ footer {
       document.getElementById('headerBookBtn').textContent = t.headerBookBtn;
       document.getElementById('mobileBookBtn').textContent = t.mobileBookBtn;
 
-      document.getElementById('videoBannerTitle').textContent = t.heroTitle;
       document.getElementById('heroBadge').textContent = t.heroBadge;
       document.getElementById('heroTitle').textContent = t.heroTitle;
       document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
       document.getElementById('heroCtaPrimary').textContent = t.heroCtaPrimary;
       document.getElementById('heroCtaSecondary').textContent = t.heroCtaSecondary;
-      renderHeroStats(t);
+
+      document.getElementById('reelTag').textContent = t.reelTag;
+      document.getElementById('reelTitle').textContent = t.reelTitle;
+      document.getElementById('reelDesc').textContent = t.reelDesc;
+      document.getElementById('reelVideoBadge').textContent = t.reelVideoBadge;
+      document.getElementById('reelCardTitle').textContent = t.reelCardTitle;
+      document.getElementById('reelCardSub').textContent = t.reelCardSub;
+      document.getElementById('chaptersLabel').textContent = t.chaptersLabel;
+      renderVideoChapters(t);
+      document.getElementById('instagramCallout').textContent = t.instagramCallout;
+      document.getElementById('instagramBtnLabel').textContent = t.instagramBtnLabel;
 
       document.getElementById('storyTag').textContent = t.storyTag;
       document.getElementById('storyTitle').textContent = t.storyTitle;
       document.getElementById('storyBody1').textContent = t.storyBody1;
       document.getElementById('storyBody2').textContent = t.storyBody2;
+      renderHeroStats(t);
       document.getElementById('storyBookBtn').textContent = t.storyBookBtn;
 
       document.getElementById('slideTag').textContent = t.slideTag;
@@ -2635,7 +2715,14 @@ footer {
     window.addEventListener('DOMContentLoaded', () => {
       const langSelect = document.getElementById('langSelect');
       applyLanguage(langSelect.value);
-      setupVideoFallback();
+
+      ['heroVideo', 'featureReelVideo'].forEach((vidId) => {
+        const v = document.getElementById(vidId);
+        if (v) {
+          const p = v.play();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        }
+      });
 
       langSelect.addEventListener('change', (e) => {
         applyLanguage(e.target.value);
